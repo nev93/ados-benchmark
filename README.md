@@ -49,6 +49,8 @@ Each item is ticked only in the commit that adds its artefact. Dates are targets
 | `suite.json` | The committed 30-task Phase 0 suite (seed `20261130`, 6 tasks in each of 5 families) |
 | `ab-ladder/` | Harder 5-tier ladder, generator, and graders |
 | `blinded-ab/` | Blinded A/B protocol, runner, and the confirmatory run reported above |
+| `ados_benchmark/exact_stats.py` | Short, dependency-free exact sign-flip test; cross-checks the Monte-Carlo analysis |
+| `docs/SENSITIVITY.md` | What the tiers 3–5 design can detect, written before its results |
 | `prompts/` | Bundled baselines (`cot`, `discovery`, length-matched `control`). ADOS is opt-in. |
 
 Phase 0 families: ARC-style grids, Mensa-style matrix rules, 4-house logic puzzles, water-jug planning, and a small rule-break grid world. Every item has a deterministic verifier.
