@@ -1,0 +1,24 @@
+{
+ "model": "gemini-neon-high-aistudio-web",
+ "model_source": "Google Neon (gemini-4-neon), via AI Studio web chat (https://aistudio.google.com/prompts/new_chat), thinking set to High, max output set to the maximum (1048576 if shown), Search grounding off. Executed by hand in the browser; no API key. Token counts and response time are recorded from the UI in each folder's meta.json when shown; otherwise null.",
+ "interface": "aistudio-web",
+ "thinking": "high",
+ "max_output": "1048576",
+ "seeds": [
+  1
+ ],
+ "conditions": {
+  "ados": "ados.txt",
+  "control": "control.txt"
+ },
+ "primary_contrast": [
+  "ados",
+  "control"
+ ],
+ "min_tier": 3,
+ "max_tier": 5,
+ "user_wrapper": "Solve the task below by careful reasoning only. Do not write or run code. Show your reasoning, then finish with the single final answer line in exactly the format the task requires.\n\n---\n",
+ "options": {
+  "note": "Sampling knobs are whatever AI Studio applies for Neon with thinking=high. The schedule records seed 1, but the web UI does not accept a sampling seed. If the UI shows token counts or a response time, copy them into that folder's meta.json."
+ }
+}

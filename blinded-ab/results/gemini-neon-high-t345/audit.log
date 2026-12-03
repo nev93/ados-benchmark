@@ -1,0 +1,7 @@
+2026-12-03T16:17:36+01:00  INIT n_calls=60 conditions=['ados', 'control'] seeds=[1]
+2026-12-03T16:17:36+01:00  PREREG protocol_sha256=ee77e408460092ea9c35908cc2b6a270e63c2ad745b13cbd5ace80057792183e
+2026-12-03T16:17:36+01:00  PREREG config_sha256=b7efa972466bcd2da8d7997866eeac6dd2edfb6767405ce9908ccdb3fab13f7d
+2026-12-03T16:17:36+01:00  PREREG task_manifest_sha256=44679189cd985db47b8d1fb15f8fc37fc568475e24a25fd2565a127e45490314
+2026-12-03T16:17:36+01:00  PREREG control_prompt_sha256=4a8e097d715a87ecd152d35948f291f63f7f472963bb91c33e72913f16002775 bytes_control=6561 bytes_ados=6624
+2026-12-03T16:17:36+01:00  SEAL schedule_sealed_sha256=d693571ba7d42db91b9947b161b336e5c66c9e16cc343007f2f85a52badbc396  (written before any model call)
+2026-12-03T16:17:36+01:00  BROWSER_QUEUE n=36 dir=/workspace/ados-eval/blinded-ab/runs/gemini-neon-high-t345/browser_queue (folders shuffled; no condition labels written; meta.json template added)
