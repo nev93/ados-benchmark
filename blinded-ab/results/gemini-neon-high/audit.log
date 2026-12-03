@@ -1,0 +1,14 @@
+2026-12-03T05:28:36+01:00  INIT n_calls=60 conditions=['ados', 'control'] seeds=[1]
+2026-12-03T05:28:36+01:00  PREREG protocol_sha256=ee77e408460092ea9c35908cc2b6a270e63c2ad745b13cbd5ace80057792183e
+2026-12-03T05:28:36+01:00  PREREG config_sha256=bdd1986d231566ea6369193b869b8ee2822fff40ceae95dfb6875764fd2e1c50
+2026-12-03T05:28:36+01:00  PREREG task_manifest_sha256=44679189cd985db47b8d1fb15f8fc37fc568475e24a25fd2565a127e45490314
+2026-12-03T05:28:36+01:00  PREREG control_prompt_sha256=4a8e097d715a87ecd152d35948f291f63f7f472963bb91c33e72913f16002775 bytes_control=6561 bytes_ados=6624
+2026-12-03T05:28:36+01:00  SEAL schedule_sealed_sha256=cb62cb89c200d944cdf4f520ace36eb8a5459dbddbb5c84a002267c6e2f5f1bf  (written before any model call)
+2026-12-03T05:29:00+01:00  BROWSER_QUEUE n=24 dir=/workspace/ados-eval/blinded-ab/runs/gemini-neon-high/browser_queue (folders shuffled; no condition labels written)
+2026-12-03T06:12:51+01:00  INGEST raw_outputs=24 model=gemini-neon-high-aistudio-web tok_in=null tok_out=null secs=null (condition labels not written)
+2026-12-03T06:13:18+01:00  OPERATOR_SETTINGS model_ui=gemini-4-neon thinking=High max_output=1048576 search_grounding=off fresh_chat_each=yes wall_times_not_logged_per_call secs=null
+2026-12-03T06:13:18+01:00  ANONYMISE records=24 redaction_terms=553 redaction_identifiers=139 (term lists not saved)
+2026-12-03T06:13:18+01:00  GRADE n=24 correct=24 (condition labels not consulted)
+2026-12-03T06:13:18+01:00  FREEZE scores_sha256=090708b6e085323b6dd5f72d6a227179cd64a4325b7b51d9c1faee5766c964c4  (recorded BEFORE unblinding)
+2026-12-03T06:13:19+01:00  FREEZE OpenTimestamps stamp requested for scores.frozen.sha256 (pending until Bitcoin-confirmed)
+2026-12-03T06:13:19+01:00  UNBLIND scores_sha256_verified=090708b6e085323b...; opening sealed schedule

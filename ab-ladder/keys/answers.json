@@ -1,0 +1,299 @@
+{
+ "tier1/task1": {
+  "kind": "str",
+  "answer": "Dane",
+  "type": "logic-grid",
+  "slot": "logic",
+  "verified_by": "MRV-CSP solver (unique) vs text-parse-back + category-permutation solver",
+  "meta": {
+   "n": 4,
+   "cats": 3,
+   "clues": 7
+  }
+ },
+ "tier1/task2": {
+  "kind": "int",
+  "answer": "206",
+  "type": "combinatorics",
+  "slot": "combinatorics",
+  "verified_by": "inclusion-exclusion formula vs brute-force loop",
+  "meta": {}
+ },
+ "tier1/task3": {
+  "kind": "int",
+  "answer": "13",
+  "type": "scheduling",
+  "slot": "scheduling",
+  "verified_by": "enumeration of all topological orders with list scheduling vs exact event-state search (idling allowed)",
+  "meta": {
+   "greedy_cp": 14,
+   "greedy_lpt": 14,
+   "lb": 12
+  }
+ },
+ "tier1/task4": {
+  "kind": "code",
+  "answer": "2 | seen = {0: 1}",
+  "type": "bug-fix",
+  "slot": "bug",
+  "verified_by": "hidden tests: original program == independent brute force on 500 inputs; mutant fails; original line passes",
+  "meta": {
+   "file": "keys/code/tier1_task4.json",
+   "base": "b1",
+   "kill_rate": 0.39,
+   "n_candidates": 11
+  }
+ },
+ "tier1/task5": {
+  "kind": "int",
+  "answer": "240",
+  "type": "word-problem",
+  "slot": "word",
+  "verified_by": "exact piecewise solve vs minute-by-minute simulation",
+  "meta": {}
+ },
+ "tier1/task6": {
+  "kind": "int",
+  "answer": "660",
+  "type": "combinatorics",
+  "slot": "combinatorics",
+  "verified_by": "memoised DP vs brute-force enumeration of distinct permutations",
+  "meta": {}
+ },
+ "tier2/task1": {
+  "kind": "str",
+  "answer": "blue",
+  "type": "logic-grid",
+  "slot": "logic",
+  "verified_by": "MRV-CSP solver (unique) vs text-parse-back + category-permutation solver",
+  "meta": {
+   "n": 5,
+   "cats": 3,
+   "clues": 11
+  }
+ },
+ "tier2/task2": {
+  "kind": "int",
+  "answer": "299",
+  "type": "combinatorics",
+  "slot": "combinatorics",
+  "verified_by": "DP over (cell,run) vs brute-force enumeration of all monotone paths",
+  "meta": {}
+ },
+ "tier2/task3": {
+  "kind": "str",
+  "answer": "14:11",
+  "type": "planning-route",
+  "slot": "planning",
+  "verified_by": "Dijkstra (earliest arrival) vs exhaustive simple-path search; checked that <=2-leg routes are not optimal",
+  "meta": {}
+ },
+ "tier2/task4": {
+  "kind": "code",
+  "answer": "8 | if s > cur_end:",
+  "type": "bug-fix",
+  "slot": "bug",
+  "verified_by": "hidden tests: original program == independent brute force on 500 inputs; mutant fails; original line passes",
+  "meta": {
+   "file": "keys/code/tier2_task4.json",
+   "base": "b2",
+   "kill_rate": 0.26,
+   "n_candidates": 4
+  }
+ },
+ "tier2/task5": {
+  "kind": "int",
+  "answer": "35",
+  "type": "word-problem",
+  "slot": "word",
+  "verified_by": "brute-force over ages 1..99 (unique) vs Gaussian elimination",
+  "meta": {}
+ },
+ "tier2/task6": {
+  "kind": "str",
+  "answer": "KLLKKLL",
+  "type": "knights-liars",
+  "slot": "logic",
+  "verified_by": "enumeration over assignments vs parse-back + knight-subset enumeration",
+  "meta": {}
+ },
+ "tier3/task1": {
+  "kind": "str",
+  "answer": "juice",
+  "type": "logic-grid",
+  "slot": "logic",
+  "verified_by": "MRV-CSP solver (unique) vs text-parse-back + category-permutation solver",
+  "meta": {
+   "n": 5,
+   "cats": 4,
+   "clues": 13
+  }
+ },
+ "tier3/task2": {
+  "kind": "int",
+  "answer": "1595",
+  "type": "combinatorics",
+  "slot": "combinatorics",
+  "verified_by": "digit DP vs brute-force loop",
+  "meta": {}
+ },
+ "tier3/task3": {
+  "kind": "int",
+  "answer": "11",
+  "type": "scheduling",
+  "slot": "scheduling",
+  "verified_by": "enumeration of all topological orders with list scheduling vs exact event-state search (idling allowed)",
+  "meta": {
+   "greedy_cp": 13,
+   "greedy_lpt": 12,
+   "lb": 10
+  }
+ },
+ "tier3/task4": {
+  "kind": "code",
+  "answer": "9 | distinct += 1",
+  "type": "bug-fix",
+  "slot": "bug",
+  "verified_by": "hidden tests: original program == independent brute force on 500 inputs; mutant fails; original line passes",
+  "meta": {
+   "file": "keys/code/tier3_task4.json",
+   "base": "b3",
+   "kill_rate": 0.223,
+   "n_candidates": 6
+  }
+ },
+ "tier3/task5": {
+  "kind": "num",
+  "answer": "353.35",
+  "type": "word-problem",
+  "slot": "word",
+  "verified_by": "Fraction arithmetic vs scaled-integer arithmetic",
+  "meta": {}
+ },
+ "tier3/task6": {
+  "kind": "int",
+  "answer": "731",
+  "type": "combinatorics",
+  "slot": "combinatorics",
+  "verified_by": "inclusion-exclusion vs DP vs brute-force enumeration",
+  "meta": {}
+ },
+ "tier4/task1": {
+  "kind": "str",
+  "answer": "Dane",
+  "type": "logic-grid",
+  "slot": "logic",
+  "verified_by": "MRV-CSP solver (unique) vs text-parse-back + category-permutation solver",
+  "meta": {
+   "n": 6,
+   "cats": 4,
+   "clues": 18
+  }
+ },
+ "tier4/task2": {
+  "kind": "int",
+  "answer": "20518250940362",
+  "type": "number-theory",
+  "slot": "number-theory",
+  "verified_by": "cycle decomposition vs binary lifting on (map,sum)",
+  "meta": {}
+ },
+ "tier4/task3": {
+  "kind": "int",
+  "answer": "52",
+  "type": "scheduling-count",
+  "slot": "scheduling",
+  "verified_by": "brute force over all permutations vs parse-back + incremental backtracking",
+  "meta": {}
+ },
+ "tier4/task4": {
+  "kind": "code",
+  "answer": "12 | if i > 1 and j > 1 and s[i - 1] == t[j - 2] and s[i - 2] == t[j - 1]:",
+  "type": "bug-fix",
+  "slot": "bug",
+  "verified_by": "hidden tests: original program == independent brute force on 500 inputs; mutant fails; original line passes",
+  "meta": {
+   "file": "keys/code/tier4_task4.json",
+   "base": "b4",
+   "kill_rate": 0.04,
+   "n_candidates": 22
+  }
+ },
+ "tier4/task5": {
+  "kind": "str",
+  "answer": "08:52",
+  "type": "word-problem",
+  "slot": "word",
+  "verified_by": "piecewise-linear exact solve vs minute-by-minute stepping",
+  "meta": {}
+ },
+ "tier4/task6": {
+  "kind": "int",
+  "answer": "852",
+  "type": "combinatorics",
+  "slot": "combinatorics",
+  "verified_by": "bitmask DP vs brute-force over all permutations",
+  "meta": {}
+ },
+ "tier5/task1": {
+  "kind": "str",
+  "answer": "4,4,19,0",
+  "type": "long-horizon-trace",
+  "slot": "long-horizon",
+  "verified_by": "structured interpreter vs text-parse-back + dispatch-table interpreter",
+  "meta": {
+   "steps": 100
+  }
+ },
+ "tier5/task2": {
+  "kind": "int",
+  "answer": "46",
+  "type": "long-horizon-planning",
+  "slot": "long-horizon",
+  "verified_by": "BFS over (cell,keys) vs A* with Manhattan heuristic",
+  "meta": {
+   "nodoor_dist": 6
+  }
+ },
+ "tier5/task3": {
+  "kind": "str",
+  "answer": "white",
+  "type": "logic-grid",
+  "slot": "logic",
+  "verified_by": "MRV-CSP solver (unique) vs text-parse-back + category-permutation solver",
+  "meta": {
+   "n": 6,
+   "cats": 5,
+   "clues": 22
+  }
+ },
+ "tier5/task4": {
+  "kind": "int",
+  "answer": "-12",
+  "type": "word-problem-chain",
+  "slot": "long-horizon",
+  "verified_by": "direct simulation vs parse-back-of-text + re-execution",
+  "meta": {}
+ },
+ "tier5/task5": {
+  "kind": "int",
+  "answer": "11",
+  "type": "long-horizon-search",
+  "slot": "long-horizon",
+  "verified_by": "BFS over states vs Bellman-Ford over explicitly enumerated state graph",
+  "meta": {}
+ },
+ "tier5/task6": {
+  "kind": "code",
+  "answer": "22 | heapq.heappush(pq, (d + w // 2, v, 1))",
+  "type": "bug-fix",
+  "slot": "bug",
+  "verified_by": "hidden tests: original program == independent brute force on 500 inputs; mutant fails; original line passes",
+  "meta": {
+   "file": "keys/code/tier5_task6.json",
+   "base": "b5",
+   "kill_rate": 0.063,
+   "n_candidates": 11
+  }
+ }
+}

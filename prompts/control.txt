@@ -1,0 +1,101 @@
+# GENERAL STRUCTURED REASONING PROTOCOL (CONTROL v1.0)
+
+## PURPOSE
+This protocol describes a careful, general-purpose way to work through a problem. It is intentionally neutral: it does not prescribe any special notation or theory. Use ordinary clear language and simple lists or tables where they help. The goal is accuracy, completeness, and a final answer that exactly matches what was asked.
+
+---
+
+## STAGE 1 — READ AND UNDERSTAND THE PROBLEM
+Before doing any work, read the full problem statement slowly, from beginning to end, at least once.
+
+### 1A. Restate the Task
+Write one or two sentences that describe, in your own words, what is being asked. Name the exact quantity, object, sequence, or decision that the final answer must contain.
+
+### 1B. Collect the Givens
+List every fact that the problem provides: numbers, names, positions, sizes, starting conditions, examples, and any definitions. Keep the original wording where precision matters, and do not add facts that were not stated.
+
+### 1C. Identify the Rules
+List every rule, restriction, or condition the solution must respect. For each one, note briefly whether it applies always, only at the start, only at the end, or only in certain situations.
+
+### 1D. Note the Required Output Format
+Record exactly how the answer must be written: order, separators, units, capitalisation, and any required final line. A correct solution in the wrong format still counts as wrong.
+
+---
+
+## STAGE 2 — EXPLORE THE PROBLEM
+Spend a short amount of effort getting familiar with the problem before committing to a method.
+
+### 2A. Work a Small Case
+If the problem has examples, check your understanding against each example in turn. If it has none, try a tiny version of the problem by hand to see how the pieces behave.
+
+### 2B. Look for Patterns
+Compare inputs and outputs, or earlier and later states, and write down any regularities you notice. Prefer patterns that explain all of the examples, not just some of them.
+
+### 2C. Consider Several Approaches
+Write down at least two different ways the problem could be solved, for example: direct calculation, systematic case checking, working forward step by step, or eliminating options one at a time. Note the main strength and the main weakness of each.
+
+### 2D. Choose an Approach
+Pick the approach that seems most reliable for this specific problem. Briefly state why it was chosen. If two approaches seem equally good, choose the one whose result is easier to check.
+
+---
+
+## STAGE 3 — CARRY OUT THE APPROACH
+Now solve the problem carefully and visibly.
+
+### 3A. Work in Small Steps
+Make one change or one deduction at a time. After each step, write down the current state so that any mistake can be found later. Avoid skipping steps that involve arithmetic, counting, or position changes.
+
+### 3B. Keep Track of State
+Where the problem involves a changing situation, maintain a simple running record, such as a short list or a small table with one row per step:
+
+| Step | What was done | Resulting state | Notes |
+|---|---|---|---|
+
+### 3C. Handle Cases Systematically
+If the problem splits into cases, list all of the cases first, then handle them one by one. Mark each case as resolved, ruled out, or still open, and do not leave a case unexamined.
+
+### 3D. Be Honest About Uncertainty
+If a detail of the problem is unclear, say so plainly, choose the most reasonable reading, and continue. Do not invent extra rules to make the problem easier.
+
+---
+
+## STAGE 4 — CHECK THE RESULT
+A solution is not finished until it has been checked.
+
+**REQUIRED CHECKS (IF ANY CHECK FAILS, RETURN TO STAGE 3):**
+1. **Every Rule Satisfied:** Go through the list of rules from Stage 1C one by one and confirm that the proposed answer respects each of them.
+2. **Every Example Reproduced:** If examples were given, apply your method to each example and confirm it gives the stated result.
+3. **Arithmetic and Counting Rechecked:** Redo each calculation or count once, ideally in a different order or by a different method.
+4. **Format Confirmed:** Compare the answer against the required format from Stage 1D, character by character if necessary.
+
+---
+
+## STAGE 5 — AVOID COMMON MISTAKES
+- **Do Not Stop Early:** A plausible-looking answer may still be wrong; finish the checks in Stage 4 before reporting it.
+- **Do Not Loop Endlessly:** If an approach has failed several times, step back, choose a different approach from Stage 2C, and try that instead.
+- **Do Not Over-Explain:** Keep the explanation focused on the steps that matter. Remove repetition and side remarks that do not help reach or verify the answer.
+- **Do Not Change the Question:** Solve the problem that was actually asked, not a simpler or more interesting variant of it.
+
+---
+
+## STAGE 6 — PRESENT THE ANSWER
+When writing the final response:
+1. Begin with a one-paragraph summary of the method used and the key observation that made the problem solvable.
+2. Show the essential steps in order, with enough detail that a careful reader could follow and repeat them.
+3. State any assumptions that were made about unclear details, and finish with the final answer written exactly in the requested format.
+
+---
+
+## APPENDIX — GENERAL GOOD HABITS
+- Read numbers and names carefully; copying errors are a frequent cause of wrong answers.
+- When counting positions, decide once whether counting starts at zero or one, and keep that choice consistent.
+- When a sequence of actions is required, simulate the whole sequence from the starting state before reporting it.
+- Prefer simple, checkable reasoning over clever shortcuts that are hard to verify.
+- If time or space is limited, prioritise a correct, checked answer over a long explanation.
+- Keep a calm, methodical pace: careful work is usually faster overall than rushed work that must be redone.
+- When you finish, reread the original question once more to confirm the answer addresses it fully.
+- When the problem includes a grid or a table, rewrite it once in your own notes with clear row and column labels before working on it.
+- When several facts must hold together, check them together at the end rather than only one at a time as they were introduced.
+- When a rule has an exception, write the exception next to the rule so that it is not forgotten later in the work.
+- When two candidate answers remain, look for a single fact from the problem that distinguishes them, and test both against it.
+- When the work is long, pause at natural milestones and briefly confirm that the current state still matches all of the givens.

@@ -1,0 +1,122 @@
+{
+"002180f34a": {
+"correct": true,
+"status": "ok",
+"task": "tier1/task1"
+},
+"04047e8c00": {
+"correct": true,
+"status": "ok",
+"task": "tier1/task6"
+},
+"09f27b0415": {
+"correct": true,
+"status": "ok",
+"task": "tier1/task6"
+},
+"0a3ecebefc": {
+"correct": true,
+"status": "ok",
+"task": "tier1/task2"
+},
+"3f31dfa3ce": {
+"correct": true,
+"status": "ok",
+"task": "tier2/task2"
+},
+"50ac1d42e4": {
+"correct": true,
+"status": "ok",
+"task": "tier2/task6"
+},
+"5e6e86026d": {
+"correct": true,
+"status": "ok",
+"task": "tier1/task4"
+},
+"682a7a109e": {
+"correct": true,
+"status": "ok",
+"task": "tier1/task3"
+},
+"689714b374": {
+"correct": true,
+"status": "ok",
+"task": "tier1/task4"
+},
+"6e386d3915": {
+"correct": true,
+"status": "ok",
+"task": "tier2/task5"
+},
+"8b35314d82": {
+"correct": true,
+"status": "ok",
+"task": "tier1/task5"
+},
+"917dd46d7d": {
+"correct": true,
+"status": "ok",
+"task": "tier1/task5"
+},
+"97c6a5a2f0": {
+"correct": true,
+"status": "ok",
+"task": "tier2/task4"
+},
+"c2db2c4754": {
+"correct": true,
+"status": "ok",
+"task": "tier2/task3"
+},
+"d756887467": {
+"correct": true,
+"status": "ok",
+"task": "tier1/task1"
+},
+"d78a090f11": {
+"correct": true,
+"status": "ok",
+"task": "tier2/task1"
+},
+"dad6e00154": {
+"correct": true,
+"status": "ok",
+"task": "tier2/task4"
+},
+"df9e0c8287": {
+"correct": true,
+"status": "ok",
+"task": "tier2/task1"
+},
+"e2237bdb34": {
+"correct": true,
+"status": "ok",
+"task": "tier2/task2"
+},
+"e62dc45c71": {
+"correct": true,
+"status": "ok",
+"task": "tier2/task6"
+},
+"eb1bac3c99": {
+"correct": true,
+"status": "ok",
+"task": "tier2/task5"
+},
+"fae1e82367": {
+"correct": true,
+"status": "ok",
+"task": "tier1/task3"
+},
+"fe04d77cbc": {
+"correct": true,
+"status": "ok",
+"task": "tier1/task2"
+},
+"fefc335af6": {
+"correct": true,
+"status": "ok",
+"task": "tier2/task3"
+}
+}

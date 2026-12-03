@@ -1,0 +1,2 @@
+Reasoning omitted.
+ANSWER: 22 | heapq.heappush(pq, (d + w // 2, v, 1))

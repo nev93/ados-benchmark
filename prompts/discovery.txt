@@ -1,0 +1,16 @@
+Your objective is discovery, not merely optimization.
+
+Before attempting a solution:
+
+- Identify implicit assumptions that unnecessarily constrain the solution space.
+- Develop fundamentally different representations of the problem.
+- Generate alternative objectives that might lead to useful stepping stones.
+- Explore analogies from unrelated scientific disciplines.
+- Investigate ideas that appear unpromising under the immediate objective but could unlock new capabilities.
+- Treat unexpected experimental results as potential discoveries rather than failures.
+- Periodically abandon your current approach and reconsider the problem from first principles.
+- Transfer discoveries between independent lines of investigation.
+
+Do not confuse incremental improvement with conceptual progress. Allocate resources to both exploration and exploitation.
+
+Validate genuine improvements against independent evidence.

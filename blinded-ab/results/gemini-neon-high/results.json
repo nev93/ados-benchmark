@@ -1,0 +1,82 @@
+{
+ "model": "gemini-neon-high-aistudio-web",
+ "n_tasks": 12,
+ "seeds": [
+  1
+ ],
+ "n_outputs": 24,
+ "conditions": {
+  "ados": {
+   "correct": 12,
+   "n": 12,
+   "acc": 1.0,
+   "ci_task_bootstrap": [
+    1.0,
+    1.0
+   ],
+   "wilson": [
+    0.7574992425007574,
+    1.0
+   ],
+   "mean_tok_out": null,
+   "truncated": null,
+   "no_answer": 0.0
+  },
+  "control": {
+   "correct": 12,
+   "n": 12,
+   "acc": 1.0,
+   "ci_task_bootstrap": [
+    1.0,
+    1.0
+   ],
+   "wilson": [
+    0.7574992425007574,
+    1.0
+   ],
+   "mean_tok_out": null,
+   "truncated": null,
+   "no_answer": 0.0
+  }
+ },
+ "contrasts": {
+  "ados-control": {
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "better": 0,
+   "worse": 0,
+   "tie": 12
+  }
+ },
+ "tiers": {
+  "ados/tier1": [
+   6,
+   6
+  ],
+  "control/tier1": [
+   6,
+   6
+  ],
+  "ados/tier2": [
+   6,
+   6
+  ],
+  "control/tier2": [
+   6,
+   6
+  ]
+ },
+ "leak_audit": {
+  "n": 24,
+  "cv_accuracy": 0.075,
+  "wilson95": [
+   0.023158327842973503,
+   0.258492152014506
+  ],
+  "chance": 0.5
+ }
+}

@@ -1,0 +1,212 @@
+[
+ {
+  "prompt": "Each example applies the same hidden transformation to a 4x4 grid of digits.\n\nExample 1 input:\n1044\n4444\n0104\n0044\nExample 1 output:\n0011\n0401\n1111\n4011\n\nExample 2 input:\n0142\n1033\n3300\n0210\nExample 2 output:\n0340\n2200\n4022\n0413\n\nExample 3 input:\n0000\n1013\n4113\n0034\nExample 3 output:\n0021\n1442\n4042\n0000\n\nTest input:\n1231\n0104\n1032\n3024\n\nWhat is the test output? Give the answer as four 4-digit rows separated by spaces, e.g. ANSWER: 0123 4012 0000 1111\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "2031402304014324",
+  "meta": "recolor+vflip",
+  "id": "grid-00",
+  "family": "grid"
+ },
+ {
+  "prompt": "Each example applies the same hidden transformation to a 4x4 grid of digits.\n\nExample 1 input:\n2000\n4042\n2340\n1032\nExample 1 output:\n1000\n2030\n4042\n2342\n\nExample 2 input:\n1400\n3100\n0001\n0102\nExample 2 output:\n0000\n0100\n3102\n1401\n\nExample 3 input:\n1041\n0224\n4224\n2241\nExample 3 output:\n0041\n2224\n4224\n1241\n\nTest input:\n2202\n3142\n4232\n1230\n\nWhat is the test output? Give the answer as four 4-digit rows separated by spaces, e.g. ANSWER: 0123 4012 0000 1111\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "1200423231322242",
+  "meta": "vflip+gravity",
+  "id": "grid-01",
+  "family": "grid"
+ },
+ {
+  "prompt": "Each example applies the same hidden transformation to a 4x4 grid of digits.\n\nExample 1 input:\n3310\n2130\n1023\n1001\nExample 1 output:\n0000\n0123\n1213\n1331\n\nExample 2 input:\n1431\n0133\n4000\n4020\nExample 2 output:\n0001\n0014\n4033\n2431\n\nExample 3 input:\n0103\n2000\n0043\n2022\nExample 3 output:\n0000\n2000\n2401\n2323\n\nTest input:\n3244\n1220\n3230\n0321\n\nWhat is the test output? Give the answer as four 4-digit rows separated by spaces, e.g. ANSWER: 0123 4012 0000 1111\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "0003331222241324",
+  "meta": "rot90+gravity",
+  "id": "grid-02",
+  "family": "grid"
+ },
+ {
+  "prompt": "Each example applies the same hidden transformation to a 4x4 grid of digits.\n\nExample 1 input:\n2031\n2101\n0400\n3004\nExample 1 output:\n0223\n0014\n0003\n0114\n\nExample 2 input:\n1012\n0022\n3413\n3113\nExample 2 output:\n0133\n0041\n1211\n2233\n\nExample 3 input:\n0132\n2400\n0104\n2123\nExample 3 output:\n0022\n1411\n0032\n0243\n\nTest input:\n4044\n0101\n0140\n0140\n\nWhat is the test output? Give the answer as four 4-digit rows separated by spaces, e.g. ANSWER: 0123 4012 0000 1111\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "0004011104440041",
+  "meta": "gravity+transpose",
+  "id": "grid-03",
+  "family": "grid"
+ },
+ {
+  "prompt": "Each example applies the same hidden transformation to a 4x4 grid of digits.\n\nExample 1 input:\n0002\n4224\n0302\n0104\nExample 1 output:\n0400\n0231\n0200\n2424\n\nExample 2 input:\n1011\n0001\n4223\n3213\nExample 2 output:\n1043\n0022\n1021\n1133\n\nExample 3 input:\n4030\n4000\n0240\n0100\nExample 3 output:\n4400\n0021\n3040\n0000\n\nTest input:\n2003\n0101\n3140\n3004\n\nWhat is the test output? Give the answer as four 4-digit rows separated by spaces, e.g. ANSWER: 0123 4012 0000 1111\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "2033011000403104",
+  "meta": "vflip+rot90",
+  "id": "grid-04",
+  "family": "grid"
+ },
+ {
+  "prompt": "Each example applies the same hidden transformation to a 4x4 grid of digits.\n\nExample 1 input:\n3222\n0413\n4420\n1403\nExample 1 output:\n0020\n2342\n3441\n3142\n\nExample 2 input:\n1030\n3204\n1241\n4243\nExample 2 output:\n0100\n4323\n1124\n3424\n\nExample 3 input:\n4001\n1141\n2213\n4124\nExample 3 output:\n1400\n1114\n3221\n4412\n\nTest input:\n3000\n0204\n1300\n0104\n\nWhat is the test output? Give the answer as four 4-digit rows separated by spaces, e.g. ANSWER: 0123 4012 0000 1111\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "0000002043304110",
+  "meta": "gravity+shiftwrap",
+  "id": "grid-05",
+  "family": "grid"
+ },
+ {
+  "prompt": "In this 3x3 number matrix, the third number of every row is produced from the first two numbers of that row by the same hidden rule (which may involve a hidden constant).\n\n6  3  34\n3  5  9\n2  6  ?\n\nWhat number replaces the '?'? Answer with just the integer.\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "5",
+  "meta": "a*a+b-k,k=5",
+  "id": "matrix-00",
+  "family": "matrix"
+ },
+ {
+  "prompt": "In this 3x3 number matrix, the third number of every row is produced from the first two numbers of that row by the same hidden rule (which may involve a hidden constant).\n\n6  2  35\n8  5  66\n9  3  ?\n\nWhat number replaces the '?'? Answer with just the integer.\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "81",
+  "meta": "a*a+b-k,k=3",
+  "id": "matrix-01",
+  "family": "matrix"
+ },
+ {
+  "prompt": "In this 3x3 number matrix, the third number of every row is produced from the first two numbers of that row by the same hidden rule (which may involve a hidden constant).\n\n5  8  35\n9  6  49\n8  2  ?\n\nWhat number replaces the '?'? Answer with just the integer.\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "11",
+  "meta": "a*b-k,k=5",
+  "id": "matrix-02",
+  "family": "matrix"
+ },
+ {
+  "prompt": "In this 3x3 number matrix, the third number of every row is produced from the first two numbers of that row by the same hidden rule (which may involve a hidden constant).\n\n5  6  55\n5  7  60\n5  2  ?\n\nWhat number replaces the '?'? Answer with just the integer.\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "35",
+  "meta": "(a+b)*k,k=5",
+  "id": "matrix-03",
+  "family": "matrix"
+ },
+ {
+  "prompt": "In this 3x3 number matrix, the third number of every row is produced from the first two numbers of that row by the same hidden rule (which may involve a hidden constant).\n\n4  2  6\n5  6  4\n8  5  ?\n\nWhat number replaces the '?'? Answer with just the integer.\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "11",
+  "meta": "k*a-b,k=2",
+  "id": "matrix-04",
+  "family": "matrix"
+ },
+ {
+  "prompt": "In this 3x3 number matrix, the third number of every row is produced from the first two numbers of that row by the same hidden rule (which may involve a hidden constant).\n\n9  5  19\n6  7  20\n3  2  ?\n\nWhat number replaces the '?'? Answer with just the integer.\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "7",
+  "meta": "a+b*k,k=2",
+  "id": "matrix-05",
+  "family": "matrix"
+ },
+ {
+  "prompt": "Four houses stand in a row, numbered 1 to 4 from left to right. Dax, Edo, Ola and Cyn each live in one house, and each owns exactly one different pet: yak, emu, cat or owl.\n\nClues:\n1. Dax does not own the owl.\n2. Dax does not live in house 3.\n3. Dax does not own the cat.\n4. Dax and Ola live next to each other.\n5. Edo lives next to the house with the yak.\n6. Ola lives next to the house with the cat.\n7. Dax and Cyn live next to each other.\n\nGive the person in each house from house 1 to house 4, then the pet in each house from house 1 to 4, e.g. ANSWER: Ola Bram Cyn Dax | cat dog owl eel\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "Cyn Dax Ola Edo | owl emu yak cat",
+  "meta": "7 clues",
+  "id": "logic-00",
+  "family": "logic"
+ },
+ {
+  "prompt": "Four houses stand in a row, numbered 1 to 4 from left to right. Hux, Cyn, Gia and Fen each live in one house, and each owns exactly one different pet: owl, emu, eel or cat.\n\nClues:\n1. Hux lives next to the house with the owl.\n2. Fen does not live in house 2.\n3. Fen does not live in house 4.\n4. Fen does not live in house 1.\n5. Fen lives next to the house with the cat.\n6. Hux does not own the eel.\n7. Hux and Fen do not live next to each other.\n8. Gia and Hux live next to each other.\n\nGive the person in each house from house 1 to house 4, then the pet in each house from house 1 to 4, e.g. ANSWER: Ola Bram Cyn Dax | cat dog owl eel\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "Hux Gia Fen Cyn | emu owl eel cat",
+  "meta": "8 clues",
+  "id": "logic-01",
+  "family": "logic"
+ },
+ {
+  "prompt": "Four houses stand in a row, numbered 1 to 4 from left to right. Dax, Ola, Hux and Bram each live in one house, and each owns exactly one different pet: dog, cat, owl or yak.\n\nClues:\n1. Bram lives next to the house with the dog.\n2. Bram and Hux live next to each other.\n3. Ola lives next to the house with the cat.\n4. Hux does not own the yak.\n5. Dax does not own the cat.\n6. Dax lives next to the house with the dog.\n7. Dax and Ola live next to each other.\n8. Ola does not live in house 2.\n\nGive the person in each house from house 1 to house 4, then the pet in each house from house 1 to 4, e.g. ANSWER: Ola Bram Cyn Dax | cat dog owl eel\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "Hux Bram Ola Dax | owl cat dog yak",
+  "meta": "8 clues",
+  "id": "logic-02",
+  "family": "logic"
+ },
+ {
+  "prompt": "Four houses stand in a row, numbered 1 to 4 from left to right. Bram, Fen, Ola and Gia each live in one house, and each owns exactly one different pet: eel, dog, cat or emu.\n\nClues:\n1. Fen does not live in house 2.\n2. Bram lives next to the house with the eel.\n3. Gia does not own the cat.\n4. Gia lives next to the house with the emu.\n5. Bram does not live in house 2.\n6. Bram lives next to the house with the cat.\n7. Bram lives somewhere to the left of Gia.\n\nGive the person in each house from house 1 to house 4, then the pet in each house from house 1 to 4, e.g. ANSWER: Ola Bram Cyn Dax | cat dog owl eel\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "Fen Ola Bram Gia | dog cat emu eel",
+  "meta": "7 clues",
+  "id": "logic-03",
+  "family": "logic"
+ },
+ {
+  "prompt": "Four houses stand in a row, numbered 1 to 4 from left to right. Edo, Dax, Ola and Ivo each live in one house, and each owns exactly one different pet: dog, yak, owl or eel.\n\nClues:\n1. Ola does not live in house 4.\n2. Ivo lives next to the house with the owl.\n3. Ivo lives next to the house with the yak.\n4. Dax lives next to the house with the yak.\n5. Edo does not own the owl.\n6. Ivo does not own the dog.\n\nGive the person in each house from house 1 to house 4, then the pet in each house from house 1 to 4, e.g. ANSWER: Ola Bram Cyn Dax | cat dog owl eel\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "Ola Ivo Edo Dax | owl eel yak dog",
+  "meta": "6 clues",
+  "id": "logic-04",
+  "family": "logic"
+ },
+ {
+  "prompt": "Four houses stand in a row, numbered 1 to 4 from left to right. Cyn, Dax, Edo and Gia each live in one house, and each owns exactly one different pet: emu, cat, yak or eel.\n\nClues:\n1. Edo lives next to the house with the emu.\n2. Cyn lives somewhere to the left of Dax.\n3. Cyn and Dax live next to each other.\n4. Gia lives next to the house with the yak.\n5. Dax does not own the cat.\n6. Edo and Gia live next to each other.\n7. Cyn does not own the cat.\n8. Dax and Gia live next to each other.\n\nGive the person in each house from house 1 to house 4, then the pet in each house from house 1 to 4, e.g. ANSWER: Ola Bram Cyn Dax | cat dog owl eel\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "Cyn Dax Gia Edo | eel yak emu cat",
+  "meta": "8 clues",
+  "id": "logic-05",
+  "family": "logic"
+ },
+ {
+  "prompt": "You have jug A (capacity 13 litres) and jug B (capacity 8 litres), both empty, and unlimited water. Operations: FA = fill A completely, FB = fill B completely, EA = empty A, EB = empty B, AB = pour A into B until A is empty or B is full, BA = pour B into A until B is empty or A is full. There are no other measurements.\n\nGoal: after your last operation, one of the jugs must contain exactly 2 litres. Use at most 14 operations.\nGive the operation sequence separated by spaces, e.g. ANSWER: FA AB EB\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "13,8,2",
+  "meta": "min_steps=8",
+  "id": "jugs-00",
+  "family": "jugs"
+ },
+ {
+  "prompt": "You have jug A (capacity 9 litres) and jug B (capacity 10 litres), both empty, and unlimited water. Operations: FA = fill A completely, FB = fill B completely, EA = empty A, EB = empty B, AB = pour A into B until A is empty or B is full, BA = pour B into A until B is empty or A is full. There are no other measurements.\n\nGoal: after your last operation, one of the jugs must contain exactly 7 litres. Use at most 14 operations.\nGive the operation sequence separated by spaces, e.g. ANSWER: FA AB EB\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "9,10,7",
+  "meta": "min_steps=8",
+  "id": "jugs-01",
+  "family": "jugs"
+ },
+ {
+  "prompt": "You have jug A (capacity 8 litres) and jug B (capacity 5 litres), both empty, and unlimited water. Operations: FA = fill A completely, FB = fill B completely, EA = empty A, EB = empty B, AB = pour A into B until A is empty or B is full, BA = pour B into A until B is empty or A is full. There are no other measurements.\n\nGoal: after your last operation, one of the jugs must contain exactly 6 litres. Use at most 14 operations.\nGive the operation sequence separated by spaces, e.g. ANSWER: FA AB EB\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "8,5,6",
+  "meta": "min_steps=6",
+  "id": "jugs-02",
+  "family": "jugs"
+ },
+ {
+  "prompt": "You have jug A (capacity 6 litres) and jug B (capacity 5 litres), both empty, and unlimited water. Operations: FA = fill A completely, FB = fill B completely, EA = empty A, EB = empty B, AB = pour A into B until A is empty or B is full, BA = pour B into A until B is empty or A is full. There are no other measurements.\n\nGoal: after your last operation, one of the jugs must contain exactly 2 litres. Use at most 14 operations.\nGive the operation sequence separated by spaces, e.g. ANSWER: FA AB EB\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "6,5,2",
+  "meta": "min_steps=6",
+  "id": "jugs-03",
+  "family": "jugs"
+ },
+ {
+  "prompt": "You have jug A (capacity 13 litres) and jug B (capacity 6 litres), both empty, and unlimited water. Operations: FA = fill A completely, FB = fill B completely, EA = empty A, EB = empty B, AB = pour A into B until A is empty or B is full, BA = pour B into A until B is empty or A is full. There are no other measurements.\n\nGoal: after your last operation, one of the jugs must contain exactly 8 litres. Use at most 14 operations.\nGive the operation sequence separated by spaces, e.g. ANSWER: FA AB EB\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "13,6,8",
+  "meta": "min_steps=8",
+  "id": "jugs-04",
+  "family": "jugs"
+ },
+ {
+  "prompt": "You have jug A (capacity 3 litres) and jug B (capacity 5 litres), both empty, and unlimited water. Operations: FA = fill A completely, FB = fill B completely, EA = empty A, EB = empty B, AB = pour A into B until A is empty or B is full, BA = pour B into A until B is empty or A is full. There are no other measurements.\n\nGoal: after your last operation, one of the jugs must contain exactly 4 litres. Use at most 14 operations.\nGive the operation sequence separated by spaces, e.g. ANSWER: FA AB EB\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "3,5,4",
+  "meta": "min_steps=6",
+  "id": "jugs-05",
+  "family": "jugs"
+ },
+ {
+  "prompt": "A puzzle on a grid (row 1 is the top, x increases to the right):\n\n..###..\n..#F#..\n..###..\n.......\n..WISP.\n.......\n\nLegend: P = you, F = flag, # = wall, . = empty, W / I / S = the word tiles WALL / IS / STOP.\nRules of the world:\n- You move one cell per move: U (up), D (down), L (left), R (right). Moving off the grid does nothing.\n- The rule 'WALL IS STOP' is active only while the three tiles W, I, S are lined up consecutively in that order, left-to-right in one row or top-to-bottom in one column.\n- While the rule is active, walls block you. While it is not active, you can walk through walls.\n- Word tiles are pushed when you walk into them (a line of adjacent tiles moves together). A push fails (and you do not move) if the last tile would leave the grid or enter a wall.\n- You win the moment you stand on F.\n\nGive a sequence of moves that wins, e.g. ANSWER: RRUL\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "{\"walls\": [[2, 0], [2, 1], [2, 2], [3, 0], [3, 2], [4, 0], [4, 1], [4, 2]], \"flag\": [3, 1], \"p\": [5, 4], \"words\": {\"W\": [2, 4], \"I\": [3, 4], \"S\": [4, 4]}}",
+  "meta": "min_moves=7",
+  "id": "baba-00",
+  "family": "baba"
+ },
+ {
+  "prompt": "A puzzle on a grid (row 1 is the top, x increases to the right):\n\n.....P.\nWIS....\n.......\n..###..\n..#F#..\n..###..\n\nLegend: P = you, F = flag, # = wall, . = empty, W / I / S = the word tiles WALL / IS / STOP.\nRules of the world:\n- You move one cell per move: U (up), D (down), L (left), R (right). Moving off the grid does nothing.\n- The rule 'WALL IS STOP' is active only while the three tiles W, I, S are lined up consecutively in that order, left-to-right in one row or top-to-bottom in one column.\n- While the rule is active, walls block you. While it is not active, you can walk through walls.\n- Word tiles are pushed when you walk into them (a line of adjacent tiles moves together). A push fails (and you do not move) if the last tile would leave the grid or enter a wall.\n- You win the moment you stand on F.\n\nGive a sequence of moves that wins, e.g. ANSWER: RRUL\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "{\"walls\": [[2, 3], [2, 4], [2, 5], [3, 3], [3, 5], [4, 3], [4, 4], [4, 5]], \"flag\": [3, 4], \"p\": [5, 0], \"words\": {\"W\": [0, 1], \"I\": [1, 1], \"S\": [2, 1]}}",
+  "meta": "min_moves=8",
+  "id": "baba-01",
+  "family": "baba"
+ },
+ {
+  "prompt": "A puzzle on a grid (row 1 is the top, x increases to the right):\n\n..###..\n..#F#..\n..###..\n....P..\nWIS....\n.......\n\nLegend: P = you, F = flag, # = wall, . = empty, W / I / S = the word tiles WALL / IS / STOP.\nRules of the world:\n- You move one cell per move: U (up), D (down), L (left), R (right). Moving off the grid does nothing.\n- The rule 'WALL IS STOP' is active only while the three tiles W, I, S are lined up consecutively in that order, left-to-right in one row or top-to-bottom in one column.\n- While the rule is active, walls block you. While it is not active, you can walk through walls.\n- Word tiles are pushed when you walk into them (a line of adjacent tiles moves together). A push fails (and you do not move) if the last tile would leave the grid or enter a wall.\n- You win the moment you stand on F.\n\nGive a sequence of moves that wins, e.g. ANSWER: RRUL\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "{\"walls\": [[2, 0], [2, 1], [2, 2], [3, 0], [3, 2], [4, 0], [4, 1], [4, 2]], \"flag\": [3, 1], \"p\": [4, 3], \"words\": {\"W\": [0, 4], \"I\": [1, 4], \"S\": [2, 4]}}",
+  "meta": "min_moves=7",
+  "id": "baba-02",
+  "family": "baba"
+ },
+ {
+  "prompt": "A puzzle on a grid (row 1 is the top, x increases to the right):\n\n.......\n.......\n..WIS..\n.###...\n.#F#...\n.###.P.\n\nLegend: P = you, F = flag, # = wall, . = empty, W / I / S = the word tiles WALL / IS / STOP.\nRules of the world:\n- You move one cell per move: U (up), D (down), L (left), R (right). Moving off the grid does nothing.\n- The rule 'WALL IS STOP' is active only while the three tiles W, I, S are lined up consecutively in that order, left-to-right in one row or top-to-bottom in one column.\n- While the rule is active, walls block you. While it is not active, you can walk through walls.\n- Word tiles are pushed when you walk into them (a line of adjacent tiles moves together). A push fails (and you do not move) if the last tile would leave the grid or enter a wall.\n- You win the moment you stand on F.\n\nGive a sequence of moves that wins, e.g. ANSWER: RRUL\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "{\"walls\": [[1, 3], [1, 4], [1, 5], [2, 3], [2, 5], [3, 3], [3, 4], [3, 5]], \"flag\": [2, 4], \"p\": [5, 5], \"words\": {\"W\": [2, 2], \"I\": [3, 2], \"S\": [4, 2]}}",
+  "meta": "min_moves=8",
+  "id": "baba-03",
+  "family": "baba"
+ },
+ {
+  "prompt": "A puzzle on a grid (row 1 is the top, x increases to the right):\n\n.P.....\n....###\nWIS.#F#\n....###\n.......\n.......\n\nLegend: P = you, F = flag, # = wall, . = empty, W / I / S = the word tiles WALL / IS / STOP.\nRules of the world:\n- You move one cell per move: U (up), D (down), L (left), R (right). Moving off the grid does nothing.\n- The rule 'WALL IS STOP' is active only while the three tiles W, I, S are lined up consecutively in that order, left-to-right in one row or top-to-bottom in one column.\n- While the rule is active, walls block you. While it is not active, you can walk through walls.\n- Word tiles are pushed when you walk into them (a line of adjacent tiles moves together). A push fails (and you do not move) if the last tile would leave the grid or enter a wall.\n- You win the moment you stand on F.\n\nGive a sequence of moves that wins, e.g. ANSWER: RRUL\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "{\"walls\": [[4, 1], [4, 2], [4, 3], [5, 1], [5, 3], [6, 1], [6, 2], [6, 3]], \"flag\": [5, 2], \"p\": [1, 0], \"words\": {\"W\": [0, 2], \"I\": [1, 2], \"S\": [2, 2]}}",
+  "meta": "min_moves=6",
+  "id": "baba-04",
+  "family": "baba"
+ },
+ {
+  "prompt": "A puzzle on a grid (row 1 is the top, x increases to the right):\n\n..P....\n.......\n.......\n.###...\n.#F#WIS\n.###...\n\nLegend: P = you, F = flag, # = wall, . = empty, W / I / S = the word tiles WALL / IS / STOP.\nRules of the world:\n- You move one cell per move: U (up), D (down), L (left), R (right). Moving off the grid does nothing.\n- The rule 'WALL IS STOP' is active only while the three tiles W, I, S are lined up consecutively in that order, left-to-right in one row or top-to-bottom in one column.\n- While the rule is active, walls block you. While it is not active, you can walk through walls.\n- Word tiles are pushed when you walk into them (a line of adjacent tiles moves together). A push fails (and you do not move) if the last tile would leave the grid or enter a wall.\n- You win the moment you stand on F.\n\nGive a sequence of moves that wins, e.g. ANSWER: RRUL\n\nWhen you are done, end your reply with exactly one final line of the form:\nANSWER: <your answer>",
+  "solution": "{\"walls\": [[1, 3], [1, 4], [1, 5], [2, 3], [2, 5], [3, 3], [3, 4], [3, 5]], \"flag\": [2, 4], \"p\": [2, 0], \"words\": {\"W\": [4, 4], \"I\": [5, 4], \"S\": [6, 4]}}",
+  "meta": "min_moves=8",
+  "id": "baba-05",
+  "family": "baba"
+ }
+]

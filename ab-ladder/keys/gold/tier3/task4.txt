@@ -1,0 +1,2 @@
+Reasoning omitted.
+ANSWER: 9 | distinct += 1

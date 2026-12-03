@@ -1,0 +1,30 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.env
+.env
+.env.*
+local.env
+*.pem
+*.key
+prompts/ados.txt
+models/
+ollama/
+*.gguf
+*.log
+results/*.jsonl
+# Redacted efficiency metrics (no model text) may be tracked:
+!results/*.metrics.jsonl
+kaggle/ados_phase0.py
+kaggle/ados_phase0.ipynb
+.gitleaks*
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+*.egg-info/
+build/
+
+# confirmatory-run integrity log (must be committable despite *.log)
+!blinded-ab/results/**/audit.log

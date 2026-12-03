@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ados-benchmark"
+version = "0.1.0"
+description = "Seeded reasoning tasks and matched-condition A/B evaluation for the ADOS system prompt."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{ name = "Michał Łacina" }]
+keywords = ["llm", "evaluation", "benchmark", "agents"]
+dependencies = ["requests>=2.31"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.8", "numpy"]
+blinded = ["numpy"]
+kaggle = ["kaggle-benchmarks==0.6.3", "pandas", "numpy"]
+
+[project.scripts]
+ados-benchmark = "ados_benchmark.cli:main"
+
+[project.urls]
+Repository = "https://github.com/nev93/ados-benchmark"
+
+[tool.setuptools.packages.find]
+include = ["ados_benchmark*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = [
+    "ab-ladder/keys",
+    "kaggle",
+    "build_kaggle.py",
+    "blinded-ab/as-run",
+    "suite.json",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = [
+    "E501",  # a few long prompt strings and table rows are clearer on one line
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tasks.py" = ["F403", "F401"]
+"ados_benchmark/tasks.py" = ["B905", "B007", "E741", "E731", "F841"]
+"run.py" = ["F403", "F401"]
+"analyze.py" = ["F403", "F401"]
+"ab-ladder/grade.py" = ["E402"]

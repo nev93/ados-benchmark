@@ -1,0 +1,5 @@
+requests>=2.31.0
+# Optional, only for the Kaggle Community Benchmarks notebook path:
+# kaggle-benchmarks==0.6.3
+# pandas
+# numpy
