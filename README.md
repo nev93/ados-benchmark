@@ -8,10 +8,18 @@ Michał Łacina — [GitHub](https://github.com/nev93) · [LinkedIn](https://www
 
 ## Results
 
-- A matched-condition run of the **30-task Phase 0 suite** (no system prompt, structured chain-of-thought, a short “discovery” baseline, a length-matched control, and ADOS) scored **100% in every condition**. The suite could not separate the prompts. The per-item table from that run is not in this checkout ([results/README.md](results/README.md)).
-- A **harder 30-task ladder** (`ab-ladder/`) was built to break that ceiling. A blinded A/B evaluation of ADOS vs a length-matched control, on the **12 tasks in tiers 1–2 with one seed** (24 outputs; not the full 30-task ladder), was run against **gemini-4-neon** (thinking High, max output 1048576, Search grounding off; one independent call per item). Token counts and latency were not logged. ADOS scored **100% (12/12; task-bootstrap 95% CI 100.0–100.0%)**; the control scored **100% (12/12; 100.0–100.0%)**. The primary paired difference (ADOS − control) was **0.0 percentage points** (CI +0.0 to +0.0; two-sided sign-flip p = 1.000; 12 ties). This is a **ceiling result** on these 12 tasks: both conditions solved every item, so they did not differ and the ladder's easier tiers did not separate the prompts on this model. Tiers 3–5 have not yet been run. Protocol, frozen scores, and the table are in [`blinded-ab/results/gemini-neon-high/`](blinded-ab/results/gemini-neon-high/).
+- A matched-condition pilot of the **Phase 0 suite** on Kaggle Community Benchmarks (no system prompt, structured chain-of-thought, a short “discovery” baseline, a length-matched control, and ADOS) scored **100% in every condition**. The suite could not separate the prompts. The per-item table and model names from that pilot are not in this checkout ([results/README.md](results/README.md)), so treat it as a documented observation, not a published result.
+- A **harder 30-task ladder** (`ab-ladder/`) was built to break that ceiling. A blinded A/B evaluation of ADOS vs a length-matched control, on the **12 tasks in tiers 1–2 with one seed** (24 outputs; not the full 30-task ladder), was run against **gemini-4-neon** (thinking High, max output 1048576, Search grounding off; one independent call per item). Token counts and latency were not logged. ADOS scored **100% (12/12; task-bootstrap 95% CI 100.0–100.0%)**; the control scored **100% (12/12; 100.0–100.0%)**. The primary paired difference (ADOS − control) was **0.0 percentage points** (CI +0.0 to +0.0; two-sided sign-flip p = 1.000; 12 ties). This is a **ceiling result** on these 12 tasks: both conditions solved every item, so they did not differ and the ladder's easier tiers did not separate the prompts on this model. Tiers 3–5 are in progress: responses are being collected; nothing has been graded or unblinded. Protocol, frozen scores, and the table are in [`blinded-ab/results/gemini-neon-high/`](blinded-ab/results/gemini-neon-high/).
 
 No other scores are claimed here.
+
+### How the runs were done
+
+- **Manual runs, one model, one seed.** Both confirmatory runs were executed by hand in the Google AI Studio web chat (gemini-4-neon, thinking High, Search grounding off), one fresh chat per call, with no API. The web UI does not accept a sampling seed, so "seed 1" labels the schedule block, not a sampling seed.
+- **Logging.** Tiers 1–2 logged no token counts or response times. For tiers 3–5, prompt and output tokens and response time are copied from the UI into each call's `meta.json` when the UI shows them.
+- **What is withheld.** The ADOS prompt text and the full raw outputs are not published (outputs can quote the prompt). The control prompt, the task files, the grader-visible `ANSWER:` records, the frozen scores and the hashes are published.
+- **Public answer keys.** The ladder is not a hidden test set (see Scope notes).
+- **Timestamps.** See [TIMESTAMPS.md](TIMESTAMPS.md) for what the OpenTimestamps proofs do and do not show.
 
 ## What exists today
 
@@ -50,6 +58,7 @@ Each item is ticked only in the commit that adds its artefact. Dates are targets
 | `ab-ladder/` | Harder 5-tier ladder, generator, and graders |
 | `blinded-ab/` | Blinded A/B protocol, runner, and the confirmatory run reported above |
 | `ados_benchmark/exact_stats.py` | Short, dependency-free exact sign-flip test; cross-checks the Monte-Carlo analysis |
+| `TIMESTAMPS.md`, `CITATION.cff` | External timestamps and how to verify them; how to cite this repo |
 | `docs/SENSITIVITY.md` | What the tiers 3–5 design can detect, written before its results |
 | `prompts/` | Bundled baselines (`cot`, `discovery`, length-matched `control`). ADOS is opt-in. |
 
@@ -79,7 +88,7 @@ Add `ados` to `--conds` only after placing `prompts/ados.txt`. Supported prefixe
 Grade ladder outputs (`DIR` contains `tier{N}/task{M}.txt`):
 
 ```bash
-python -m ados_benchmark grade --self-test
+python ab-ladder/grade.py --self-test          # gold 30/30, junk 0/30
 python -m ados_benchmark grade DIR_A DIR_B --names control ados
 ```
 

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or its protocol, please cite it as below."
+title: "ados-benchmark: seeded reasoning tasks and blinded A/B evaluation of a structured system prompt"
+authors:
+  - family-names: "Łacina"
+    given-names: "Michał Jerzy"
+repository-code: "https://github.com/nev93/ados-benchmark"
+license: MIT
+version: 0.1.0
+date-released: 2026-12-03
+keywords:
+  - llm
+  - evaluation
+  - benchmark
+  - blinded A/B test
+  - pre-registration

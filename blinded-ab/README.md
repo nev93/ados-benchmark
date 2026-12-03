@@ -15,7 +15,7 @@ Needs `numpy`, `requests`, a model backend configured for the run, and your own 
 
 ## Confirmatory run (gemini-4-neon)
 
-The run in [results/gemini-neon-high/](results/gemini-neon-high/) compared ADOS to the length-matched control on **12 tasks (tiers 1–2 only), two conditions, one seed** (24 outputs). Model: **gemini-4-neon**, thinking High, max output 1048576, Search grounding off; one independent call per item. Token counts and latency were not logged. Tiers 3–5 have not yet been run.
+The run in [results/gemini-neon-high/](results/gemini-neon-high/) compared ADOS to the length-matched control on **12 tasks (tiers 1–2 only), two conditions, one seed** (24 outputs). Model: **gemini-4-neon**, thinking High, max output 1048576, Search grounding off; one independent call per item. Token counts and latency were not logged. Tiers 3–5 are in progress (pre-registered 3 Dec 2026); nothing has been graded or unblinded.
 
 | condition | correct | accuracy | 95% CI (task bootstrap) |
 |---|---|---|---|
