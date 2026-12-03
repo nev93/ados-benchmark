@@ -4,7 +4,7 @@ Seeded reasoning tasks and matched-condition A/B evaluation of a structured syst
 
 The ADOS prompt itself is **not** in this repository. See [prompts/README.md](prompts/README.md) if you want to add it locally.
 
-Michał Łacina — [GitHub](https://github.com/nev93) · [LinkedIn](https://www.linkedin.com/in/michallacina)
+Michał Łacina — [GitHub](https://github.com/nev93) · [LinkedIn](https://www.linkedin.com/in/michal-lacina-865451429)
 
 ## Results
 
@@ -13,33 +13,29 @@ Michał Łacina — [GitHub](https://github.com/nev93) · [LinkedIn](https://www
 
 No other scores are claimed here.
 
-## Roadmap
+## What exists today
 
-Status as of 3 Dec 2026. Each item is ticked only in the commit that adds its artefact, and that commit is linked from the item. Dates are targets. If one is missed, the item stays unticked and a note is added. It is not silently re-dated.
+- **Seeded task suite with deterministic verifiers.** 30 Phase 0 tasks across 5 families (`suite.json`, seed `20261130`); generation determinism is tested.
+- **Five-tier, 30-task ladder** (`ab-ladder/`). Every answer key is checked by two independent computations. Bug-fix tasks are graded by running 500 hidden tests.
+- **Blinded A/B protocol and runner** (`blinded-ab/`). Per-call opaque IDs, a sealed condition schedule, scores hashed before unblinding, an OpenTimestamps stamp, and a blinding-leakage audit.
+- **Tiers 1–2 confirmatory run** on gemini-4-neon. Ceiling result, 12/12 vs 12/12; see [Results](#results).
+- **Efficiency tooling**: `ados-benchmark efficiency` reports tokens, latency, cost per correct answer and accuracy per 1k tokens, each with task-bootstrap 95% CIs.
 
-### Done
+### In progress
 
-- [x] **Seeded task suite with deterministic verifiers.** 30 Phase 0 tasks across 5 families (`suite.json`, seed `20261130`); generation determinism is tested.
-- [x] **Five-tier, 30-task ladder** (`ab-ladder/`). Every answer key is checked by two independent computations. Bug-fix tasks are graded by running 500 hidden tests.
-- [x] **Blinded A/B protocol and runner** (`blinded-ab/`). Per-call opaque IDs, a sealed condition schedule, scores hashed before unblinding, an OpenTimestamps stamp, and a blinding-leakage audit.
-- [x] **Tiers 1–2 confirmatory run** on gemini-4-neon. Ceiling result, 12/12 vs 12/12; see [Results](#results).
-- [x] **Tiers 3–5 pre-registered, 3 Dec 2026.** The config, task manifest and sealed schedule were hashed before any scored call (the schedule covers the full ladder, one seed; the 36 tier 3–5 calls are queued). The hashes are in `blinded-ab/results/gemini-neon-high-t345/audit.log`, and the config is alongside it. The run is in progress.
-- [x] **Efficiency tooling**: `ados-benchmark efficiency` reports tokens, latency, cost per correct answer and accuracy per 1k tokens, each with task-bootstrap 95% CIs.
+- **Tiers 3–5, pre-registered 3 Dec 2026.** The config, task manifest and sealed schedule were hashed before any scored call (the schedule covers the full ladder, one seed; the 36 tier 3–5 calls are queued). The hashes are in `blinded-ab/results/gemini-neon-high-t345/audit.log`, and the config is alongside it. No tier 3–5 scores exist yet.
 
-### Milestones
+## Next
+
+Each item is ticked only in the commit that adds its artefact. Dates are targets; a missed date stays unticked with a note, not silently re-dated. Later work is in [ROADMAP.md](ROADMAP.md).
 
 | Target | Milestone | Deliverable and acceptance test |
 |---|---|---|
-| 5 Dec 2026 | [ ] **One-command reproduction** | `ados-benchmark reproduce` regenerates the suite and ladder byte-identically, checks the task-manifest hashes, runs the grader self-test, then re-grades the published `anon/` records and checks that the `scores.json` SHA-256 matches the logged frozen hash. The check is part of the test suite. |
-| 6 Dec 2026 | [ ] **Data-integrity and contamination audit** | Report in `results/audit.md`. (1) Uniqueness and near-duplicate rates of generated instances across 10,000 seeds per slot. (2) Heuristic and format-only baselines per tier, such as the greedy scheduler and answer-prior guessers, so that an accuracy figure can be read against a floor. (3) A statement of what the public answer keys do and do not allow. |
 | 8 Dec 2026 | [ ] **Tiers 3–5 blinded confirmatory result** | Run completed by the pre-registered protocol (complete seed block only). Scores are frozen and hashed before unblinding. Reported: ADOS vs control, accuracy by tier, task-bootstrap CI, sign-flip test, and a ceiling/floor flag. A pooled 30-task analysis is reported as secondary and exploratory. Nulls and ceilings are reported as such. |
 | 9 Dec 2026 | [ ] **Inference-efficiency report (gemini-4-neon)** | `results/efficiency.md` for the 36 tier 3–5 calls (ADOS vs control, one seed), built from the per-call prompt tokens, output tokens and response time recorded for each call. Reported per condition: tokens and seconds per solved task, accuracy per 1k tokens, cost per correct answer (hypothetical API prices, labelled as such), and task-bootstrap 95% CIs. Tiers 1–2 were not logged and are listed as such; no figures are estimated for them. |
-| 9 Dec 2026 | [ ] **Pre-registration of the ladder-v2 study** | `PREREG-v2.md`: hypotheses, primary and secondary endpoints, analysis plan, a simulation-based power analysis (tasks and seeds needed for a given effect size), stopping rules, and the SHA-256 commitment to a held-out generator seed. The file is hashed and timestamped before the v2 set is generated. The seed is revealed when the v2 study reports. |
-| 10 Dec 2026 | [ ] **Ladder v2 generator** | Instance-indexed generator: at least 150 tasks (target 300), each key verified by two independent computations. A structural difficulty measure (e.g. reference-solver search effort and constraint count) is reported per slot, with a check that it increases with tier. |
 | 12 Dec 2026 | [ ] **v0.2.0 release** | Tagged release with a changelog, `CITATION.cff`, a passing test suite, and the README results section updated from the artefacts above. |
-| by 15 Jan 2027 | [ ] **PLE agent-harness write-up** | The agent harness for Google's Physical-Engineering's Last Exam on Kaggle is published after the competition closes on 6 Jan 2027: design, ablations and telemetry. It is private until then. |
 
-### Scope notes
+## Scope notes
 
 - The public answer keys mean the ladder is **not** a hidden test set. v2 uses a committed, later-revealed seed for that reason.
 - Everything above is a measurement of one prompt against a length-matched control. No claim is made beyond the models and tasks actually run.
