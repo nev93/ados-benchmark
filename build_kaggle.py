@@ -34,7 +34,7 @@ N_JOBS      = 4          # parallel threads per model run
 API_RETRIES = 3          # infra retries on exceptions only (never on wrong answers), identical for all conditions
 MODELS      = None       # None = auto-pick one model per family below; or e.g. ["google/gemini-...", "anthropic/claude-...", "deepseek-ai/..."]
 FAMILY_PREFS = {         # substrings tried in order within each family
-    "google":    ["flash", "pro"],          # cheap-first: free quota is ~$10/day, $100/month
+    "google":    ["flash", "pro"],          # try Flash first, then Pro
     "anthropic": ["haiku", "sonnet", "opus"],
     "deepseek":  ["r1", "reasoner", "v3", "deepseek"],
 }
@@ -118,12 +118,12 @@ def ados_phase0(llm, pilot: bool = False) -> dict:
     tag = re.sub(r"[^A-Za-z0-9]+", "_", getattr(llm, "name", "model")) + ("_pilot" if pilot else "")
     path = f"{OUT_DIR}/results_{tag}.csv"
     prev = pd.read_csv(path) if os.path.exists(path) else pd.DataFrame()
-    if len(prev): prev = prev[prev.error.isna()]          # RESUME: keep clean items, redo errored ones (e.g. quota ran out)
+    if len(prev): prev = prev[prev.error.isna()]          # RESUME: keep clean items, redo errored ones
     done = set(zip(prev.task, prev.cond, prev.seed)) if len(prev) else set()
     df = pd.DataFrame([dict(task_id=i, cond=c, seed=s) for c in CONDITIONS for s in seeds for i in ids if (i, c, s) not in done])
     print(f"{tag}: {len(done)} items already done, {len(df)} to run")
     if len(df):
-        df = df.sample(frac=1, random_state=0).reset_index(drop=True)   # interleave conditions so a quota cut-off hits all equally
+        df = df.sample(frac=1, random_state=0).reset_index(drop=True)   # interleave conditions so a mid-run stop hits all equally
         runs = solve_item.evaluate(llm=[llm], evaluation_data=df, n_jobs=N_JOBS, on_failure="continue")
         new = pd.DataFrame([r for r in runs.as_dataframe()["result"] if isinstance(r, dict)])
         res = pd.concat([prev, new], ignore_index=True)
@@ -148,7 +148,7 @@ if RUN_MODE == "full":
     full_runs = {}
     for m in MODELS:
         print("=" * 20, m)
-        full_runs[m] = ados_phase0.run(kbench.llms[m])   # resumable: re-run this cell after a quota reset to finish errored items
+        full_runs[m] = ados_phase0.run(kbench.llms[m])   # resumable: re-run this cell to finish errored items
 elif RUN_MODE == "task":   # Save Task / "Evaluate More Models": platform swaps the model behind kbench.llm
     task_run = ados_phase0.run(kbench.llm)
 ''')

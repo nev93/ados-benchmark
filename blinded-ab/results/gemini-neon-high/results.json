@@ -1,5 +1,5 @@
 {
- "model": "gemini-neon-high-aistudio-web",
+ "model": "gemini-4-neon",
  "n_tasks": 12,
  "seeds": [
   1

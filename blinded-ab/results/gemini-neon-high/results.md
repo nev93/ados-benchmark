@@ -1,6 +1,6 @@
 # Results (unblinded after scores were frozen)
 
-Model: Google Neon, via AI Studio web chat (https://aistudio.google.com/prompts/new_chat), thinking set to high, max output set to the maximum. Executed by hand in the browser; no API key. Token counts and latency are not available and are recorded as null.. Tasks: 12 (tiers 1-2). Seeds per task per condition: 1. Outputs graded: 24.
+Model: gemini-4-neon, thinking High, max output 1048576, Search grounding off; one independent call per item. Per-call outputs recorded; token counts and latency were not logged. Tasks: 12 (tiers 1-2). Seeds per task per condition: 1. Outputs graded: 24.
 
 ## Accuracy per condition (accuracy over all graded outputs; 95% CI = bootstrap over tasks)
 

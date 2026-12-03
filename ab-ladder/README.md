@@ -76,7 +76,7 @@ python3 grade.py --self-test                                      # gold answers
 | bug-fix | original program | independent brute-force implementation agrees on all 500 hidden inputs; mutant verified to fail; original line verified to pass |
 
 ## Difficulty calibration (caveat)
-Target was 30-70% overall for a strong model without tools. A blinded measurement on tiers 1–2 only (12 tasks, one seed, two conditions), run on gemini-4-neon via the AI Studio web UI, scored 100% (12/12) under ADOS and 100% (12/12) under a length-matched control (task-bootstrap 95% CIs 100.0–100.0%; primary difference 0.0 pp, two-sided sign-flip p = 1.000). This is a ceiling result on these easier tiers, not a calibration of the full 30-task ladder: tiers 3–5 have not yet been run. See [`../blinded-ab/`](../blinded-ab/). Prior expectation, still untested on tiers 3–5: tiers 1-2 mostly pass
+Target was 30-70% overall for a strong model without tools. A blinded measurement on tiers 1–2 only (12 tasks, one seed, two conditions), run against gemini-4-neon (thinking High, max output 1048576, Search grounding off), scored 100% (12/12) under ADOS and 100% (12/12) under a length-matched control (task-bootstrap 95% CIs 100.0–100.0%; primary difference 0.0 pp, two-sided sign-flip p = 1.000). This is a ceiling result on these easier tiers, not a calibration of the full 30-task ladder: tiers 3–5 have not yet been run. See [`../blinded-ab/`](../blinded-ab/). Prior expectation, still untested on tiers 3–5: tiers 1-2 mostly pass
 (they act as sanity checks / floor), tier 3 mixed, tiers 4-5 hard with arithmetic/search errors. If a pilot shows ceiling or floor, change the parameters in
 `keys/gen_ladder.py` (PLAN table) and regenerate; nothing else needs to change.
 

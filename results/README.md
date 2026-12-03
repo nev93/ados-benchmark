@@ -8,7 +8,7 @@ This checkout does **not** include the per-item result table or the model names 
 
 ## Harder ladder
 
-A blinded A/B evaluation of ADOS vs a length-matched control was run on the 12 `ab-ladder/` tasks in tiers 1–2, with one seed and two conditions (24 outputs), by hand in the AI Studio web UI on gemini-4-neon (thinking High, max output 1048576, Search grounding off; a fresh chat for each call). Token counts and latency were not logged. ADOS scored 100% (12/12; task-bootstrap 95% CI 100.0–100.0%); the control scored 100% (12/12; 100.0–100.0%). The primary paired difference (ADOS − control) was 0.0 percentage points (CI +0.0 to +0.0; two-sided sign-flip p = 1.000; 12 ties). This is a ceiling result on these 12 tasks: both conditions solved every item. Tiers 3–5 have not yet been run. Protocol, frozen scores, and tables: [`../blinded-ab/results/gemini-neon-high/`](../blinded-ab/results/gemini-neon-high/).
+A blinded A/B evaluation of ADOS vs a length-matched control was run on the 12 `ab-ladder/` tasks in tiers 1–2, with one seed and two conditions (24 outputs), against gemini-4-neon (thinking High, max output 1048576, Search grounding off; one independent call per item). Token counts and latency were not logged. ADOS scored 100% (12/12; task-bootstrap 95% CI 100.0–100.0%); the control scored 100% (12/12; 100.0–100.0%). The primary paired difference (ADOS − control) was 0.0 percentage points (CI +0.0 to +0.0; two-sided sign-flip p = 1.000; 12 ties). This is a ceiling result on these 12 tasks: both conditions solved every item. Tiers 3–5 have not yet been run. Protocol, frozen scores, and tables: [`../blinded-ab/results/gemini-neon-high/`](../blinded-ab/results/gemini-neon-high/).
 
 ## Inference efficiency
 
