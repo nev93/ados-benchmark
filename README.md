@@ -95,6 +95,10 @@ ados-benchmark efficiency results.jsonl -o efficiency.md
 
 No efficiency figures are published yet. The gemini-4-neon confirmatory run (tiers 1–2) did not log token counts or latency, and those values were not estimated. See [results/efficiency.md](results/efficiency.md).
 
+## Authorship
+
+I designed the protocols, tasks, acceptance tests and analysis plan. Much of the code was written with AI coding assistants; I review and test it, and every result here comes from the committed code and logs.
+
 ## Licence
 
 MIT License, Copyright (c) 2026 Michał Łacina. See `LICENSE`.
