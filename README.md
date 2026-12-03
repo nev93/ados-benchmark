@@ -4,6 +4,8 @@ Seeded reasoning tasks and matched-condition A/B evaluation of a structured syst
 
 The ADOS prompt itself is **not** in this repository. See [prompts/README.md](prompts/README.md) if you want to add it locally.
 
+Michał Łacina — [GitHub](https://github.com/nev93) · [LinkedIn](https://www.linkedin.com/in/michallacina)
+
 ## Results
 
 - A matched-condition run of the **30-task Phase 0 suite** (no system prompt, structured chain-of-thought, a short “discovery” baseline, a length-matched control, and ADOS) scored **100% in every condition**. The suite could not separate the prompts. The per-item table from that run is not in this checkout ([results/README.md](results/README.md)).
@@ -70,4 +72,4 @@ No efficiency figures are published yet. The gemini-4-neon confirmatory run was 
 
 MIT License, Copyright (c) 2026 Michał Łacina. See `LICENSE`.
 
-This project is not affiliated with Kaggle or Google. It does not contain PELE task data.
+This project is not affiliated with Kaggle or Google. It does not contain PLE task data.
