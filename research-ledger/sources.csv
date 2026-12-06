@@ -1,2 +1,5 @@
 source_id,source_url,kind,proposed_task,status
 bb5-proof,https://arxiv.org/abs/2509.12337,published-formal-result,scoped-machine-behavior-certificate,source-candidate
+erdos-125-2026,https://arxiv.org/html/2605.22763v2,published-formal-result,restricted-digit-sumset-lower-density,source-candidate
+erdos-12i-2026,https://arxiv.org/html/2605.22763v2,published-formal-result,sparse-divisibility-constrained-construction,source-candidate
+erdos-183-2026,https://openai.com/index/ten-advances-in-mathematics/,published-research-report,multicolour-Ramsey-proof-or-finite-certificate,source-candidate

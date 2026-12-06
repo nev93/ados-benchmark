@@ -17,6 +17,8 @@ The Antigravity entries summarize historical logs and source audits, with raw lo
 
 ## Research challenge intake
 
+[2026 shortlist and acceptance tests](2026-shortlist.md)
+
 | Public source | Proposed test | Status |
 |---|---|---|
 | [Determination of the fifth Busy Beaver value](https://arxiv.org/abs/2509.12337), Sterin and the bbchallenge collaboration | Use a scoped machine-behavior subproblem with an independently checked certificate. Use a fresh variant when possible. Do not score recall of the published BB(5) value as solving the research problem. | Candidate source; no task frozen and no run yet. |
