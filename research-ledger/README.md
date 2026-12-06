@@ -17,6 +17,8 @@ There are **no independently verified ADOS-over-Carbon wins on public research c
 
 The Antigravity entries summarize historical logs and source audits, with raw local paths, solver outputs, and private prompts withheld. They are labeled differently from the public ladder artifacts. The two Baba timings are not comparable solve times.
 
+[FrontierMath Erdős cohort](frontiermath-erdos-cohort.md): 68 exact statement IDs with the initial Fable results.
+
 ## Research challenge intake
 
 [2026 shortlist and acceptance tests](2026-shortlist.md)
