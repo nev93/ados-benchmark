@@ -3,3 +3,11 @@ baba-carbon-historical,baba-mutable-rules,carbon-high,parent-session,antigravity
 baba-hydrogen-p0,baba-mutable-rules,hydrogen-high,ados-p0,antigravity,3211,1001,win-at-input-249,rejected-by-screenshot-checker,historical-log-and-source-audit,unmatched
 baba-neon-blocked,baba-mutable-rules,neon-high,ados-p0,antigravity,,,not-launched,not-applicable,setup-log,not-run
 ladder-neon-tier12,ladder-tier-1-and-2,neon-high,ados-vs-length-matched-control,ai-studio,,,12-of-12-vs-12-of-12,graded-ceiling,public-paired-artifacts,matched
+r125-base,erdos-125-2026,gpt-6.2-sol-medium,baseline,in-house-subagent,242,,full-proof,pass,operator-proof-review,matched-pilot
+r125-p0,erdos-125-2026,gpt-6.2-sol-medium,ados-p0,in-house-subagent,232,,full-proof,pass,operator-proof-review,matched-pilot
+r138-base,erdos-138-2026,gpt-6.2-sol-medium,baseline,in-house-subagent,20,,full-proof,pass,operator-proof-review,matched-pilot
+r138-p0,erdos-138-2026,gpt-6.2-sol-medium,ados-p0,in-house-subagent,29,,full-proof,pass,operator-proof-review,matched-pilot
+r183-base,erdos-183-2026,gpt-6.2-sol-medium,baseline,in-house-subagent,51,,partial,no-full-proof,operator-proof-review,matched-pilot
+r183-p0,erdos-183-2026,gpt-6.2-sol-medium,ados-p0,in-house-subagent,101,,partial,no-full-proof,operator-proof-review,matched-pilot
+agda-base,anchored-gda-2026,gpt-6.2-sol-medium,baseline,in-house-subagent,20,,full-proof,pass,operator-proof-review,matched-pilot
+agda-p0,anchored-gda-2026,gpt-6.2-sol-medium,ados-p0,in-house-subagent,13,,full-proof,pass,operator-proof-review,matched-pilot

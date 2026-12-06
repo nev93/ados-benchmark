@@ -4,6 +4,8 @@
 
 There are **no independently verified ADOS-over-Carbon wins on public research challenges** in this ledger yet. The starter entries below show the distinction between an observed run, a rejected self-check, and a controlled comparison. The existing ladder results remain separate.
 
+[First 2026 paired reconstruction results](2026-paired-pilot.md): Sol 3/4 plain, 3/4 with ADOS.
+
 ## Calibration runs
 
 | Task | Model and setting | Elapsed | Outcome | What the evidence supports |
