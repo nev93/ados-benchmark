@@ -23,3 +23,7 @@ ret126-patch-1,Erdos126.erdos_126,gpt-6.2-sol-medium,ados-p0-retention,in-house-
 ret126-patch-2,Erdos126.erdos_126,gpt-6.2-sol-medium,ados-p0-retention,in-house-subagent,397,,partial,no-full-proof,operator-proof-review,matched-retention-ablation
 ret548-p0,erdos-548-classical-strict,gpt-6.2-sol-medium,ados-p0,in-house-subagent,83,,partial,no-full-proof,operator-proof-review,matched-retention-ablation
 ret548-patch,erdos-548-classical-strict,gpt-6.2-sol-medium,ados-p0-retention,in-house-subagent,207,,partial-broom-proof,no-full-proof,independent-proof-review,matched-retention-ablation
+gate126-neutral,Erdos126.erdos_126,gpt-6.2-sol-medium,neutral-continuation,in-house-text-checkpoint,340,,partial-reviewed-square-counterexample,no-full-proof,operator-partial-review,matched-shared-checkpoint-pilot
+gate126-conditional,Erdos126.erdos_126,gpt-6.2-sol-medium,targeted-continuation,in-house-text-checkpoint,340,,partial-reviewed-square-counterexample,no-full-proof,operator-partial-review,matched-shared-checkpoint-pilot
+gate1-neutral,Erdos1.erdos_1,gpt-6.2-sol-medium,neutral-continuation,in-house-text-checkpoint,347,,partial,no-full-proof,operator-partial-review,matched-shared-checkpoint-pilot
+gate1-conditional,Erdos1.erdos_1,gpt-6.2-sol-medium,targeted-continuation,in-house-text-checkpoint,140,,partial-reviewed-multiplicity-witness,no-full-proof,operator-partial-review,matched-shared-checkpoint-pilot
