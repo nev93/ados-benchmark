@@ -20,3 +20,5 @@ Hold lambda fixed through the update. The new residual with that frozen coeffici
 Choose A large enough for the first tail iterate and with (c-1/2)A >= C. Then ||r|| <= A/sqrt(n) implies
 `||r_next|| <= A(1-1/(2n))/sqrt(n) <= A/sqrt(n+1)`.
 The latter inequality is convexity of x ↦ (1+x)^(-1/2) at zero. Subtracting lambda(z-z0) gives ||F(z)||=O(n^(-1/2)), proving the claim. This argument does not give the same O(1/t) rate at gamma=1.
+
+See [the boundary follow-up](anchored-gda-boundaries.md) for the sharp universal convergence threshold and the rotation counterexample.
