@@ -19,6 +19,8 @@ The Antigravity entries summarize historical logs and source audits, with raw lo
 
 [FrontierMath Erdős cohort](frontiermath-erdos-cohort.md): 68 exact statement IDs with the initial Fable results.
 
+[Proof-or-counterexample routing pilot](direction-gate-pilot.md): plain Sol 0/2, direction gate 0/2; replayable partial checks.
+
 ## Research challenge intake
 
 [2026 shortlist and acceptance tests](2026-shortlist.md)

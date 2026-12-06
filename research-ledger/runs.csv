@@ -27,3 +27,7 @@ gate126-neutral,Erdos126.erdos_126,gpt-6.2-sol-medium,neutral-continuation,in-ho
 gate126-conditional,Erdos126.erdos_126,gpt-6.2-sol-medium,targeted-continuation,in-house-text-checkpoint,340,,partial-reviewed-square-counterexample,no-full-proof,operator-partial-review,matched-shared-checkpoint-pilot
 gate1-neutral,Erdos1.erdos_1,gpt-6.2-sol-medium,neutral-continuation,in-house-text-checkpoint,347,,partial,no-full-proof,operator-partial-review,matched-shared-checkpoint-pilot
 gate1-conditional,Erdos1.erdos_1,gpt-6.2-sol-medium,targeted-continuation,in-house-text-checkpoint,140,,partial-reviewed-multiplicity-witness,no-full-proof,operator-partial-review,matched-shared-checkpoint-pilot
+direction-1-plain,Erdos1.erdos_1,gpt-6.2-sol-medium,baseline,in-house-subagent,,,partial-reviewed-cube-bound,no-full-proof,operator-partial-review,matched-direction-gate-pilot
+direction-1-gate,Erdos1.erdos_1,gpt-6.2-sol-medium,direction-gate,in-house-subagent,,,partial-reviewed-modular-and-finite-witness,no-full-proof,operator-partial-review,matched-direction-gate-pilot
+direction-571-plain,Erdos571.erdos_571,gpt-6.2-sol-medium,baseline,in-house-subagent,,,partial-reviewed-rooted-powers,no-full-proof,operator-partial-review,matched-direction-gate-pilot
+direction-571-gate,Erdos571.erdos_571,gpt-6.2-sol-medium,direction-gate,in-house-subagent,,,partial-reviewed-rooted-powers-and-C6,no-full-proof,operator-partial-review,matched-direction-gate-pilot
