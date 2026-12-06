@@ -10,11 +10,11 @@ z_{t+1}=z_t-\frac{G(z_t)}{K\sqrt{t+\gamma}}+\frac{\gamma}{t+\gamma}(z_0-z_t),\qq
 | Fixed parameter | General squared-residual bound | Obstruction |
 |---|---|---|
 | \(0<\gamma\le 1/2\) | Convergence is not guaranteed | A planar rotation has \(\lVert G(z_t)\rVert^2=\Theta(t^{1-2\gamma})\). |
-| \(1/2<\gamma<1\) | \(O(t^{1-2\gamma})\) | The rotation attains that order except possibly at finitely many parameters. |
-| \(\gamma=1\) | \(O(\log^2(t)/t)\) | Rotation itself is \(O(1/t)\). Universal \(O(1/t)\) at this endpoint is not established here. |
-| \(\gamma>1\) | \(O(1/t)\) | No sufficient threshold strictly below \(1\) can cover all higher fixed parameters. |
+| \(1/2<\gamma<1\) | \(O(t^{1-2\gamma})\) | The rotation attains that order for every fixed parameter in this range. |
+| \(\gamma=1\) | \(O(1/t)\) | Sharp for a scalar linear operator. |
+| \(\gamma>1\) | \(O(1/t)\) | Sharp for a scalar linear operator. |
 
-Thus **\(\gamma>1/2\) is exactly the universal range for residual convergence**. The \(1/t\) rate has boundary \(1\), with inclusion of the endpoint left unresolved here.
+Thus **\(\gamma>1/2\) is exactly the universal range for residual convergence**. The **universal \(1/t\) squared-residual rate holds exactly for \(\gamma\ge1\)**.
 
 ## 1. Upper bounds
 
@@ -34,7 +34,7 @@ Holding \(\lambda_t\) fixed for one update changes the residual to \((1-b)r_t+\D
 \]
 The true normalized residual differs from \(r_t\) by \(O(n^{-1/2})\).
 
-For \(1/2<\gamma<1\), set \(s=\gamma-1/2\). Scaling by \(n^s\) gives a coefficient \((1+1/n)^s q_n=1+O(n^{-2})\) and summable forcing \(O(n^{\gamma-2})\). This proves \(r_t=O(n^{-s})\). At \(\gamma=1\), scaling by \(\sqrt n\) gives coefficient \(\sqrt{1+n^{-3}}\) exactly, with forcing \(O(n^{-1})\), hence \(r_t=O(\log n/\sqrt n)\). For \(\gamma>1\), choose \(1/2<c<\gamma-1/2\) and induct \(r_t=O(n^{-1/2})\): an envelope \(A/\sqrt n\) works on the tail if \((c-1/2)A\ge C\).
+For \(1/2<\gamma<1\), set \(s=\gamma-1/2\). Scaling by \(n^s\) gives a coefficient \((1+1/n)^s q_n=1+O(n^{-2})\) and summable forcing \(O(n^{\gamma-2})\). This proves \(r_t=O(n^{-s})\). The critical case \(\gamma=1\) needs a cancellation argument; see Section 3. For \(\gamma>1\), choose \(1/2<c<\gamma-1/2\) and induct \(r_t=O(n^{-1/2})\): an envelope \(A/\sqrt n\) works on the tail if \((c-1/2)A\ge C\).
 
 ## 2. Rotation: failure through \(\gamma=1/2\)
 
@@ -59,23 +59,51 @@ Hence the forcing modulus is at most \(2\gamma/\sqrt{1+\gamma}\le1\), whereas \(
 \]
 so summing logarithms yields \(|P_t|^2=\Theta(t^{1-2\gamma})\). This proves both divergence below \(1/2\) and nonconvergence at \(1/2\).
 
-## 3. Rotation: generic sharpness and finitely many exceptions
+## 3. Critical endpoint \(\gamma=1\)
 
-Use the same recurrence and complexify \(\gamma\) in the strip \(0<\Re\gamma<3/2\), with principal square roots. No \(a_j\) vanishes there: vanishing would imply \(j+\gamma=-j^2\). On compacts in the strip, the large-\(j\) log expansion is
+Use \(n=t+1\), \(y_t=z_t-z_0\), \(u_t=\sqrt n F(z_t)+y_t\), and \(s_n=\sqrt{1+1/n}\). Then \(y_{t+1}=y_t-u_t/n\), and with \(\Delta F=F(z_{t+1})-F(z_t)\),
 \[
-\log a_j=-i j^{-1/2}+(1/2-\gamma)j^{-1}+O(j^{-3/2}).
+u_{t+1}=s_n[(1-1/n)u_t+\sqrt n\,\Delta F]+(1-s_n)y_{t+1}.
 \]
-In particular \(|P_t|\asymp t^{1/2-\Re\gamma}\), locally uniformly. Introduce the comparison trajectory, distinct from \(h_j\) above,
+Write \(Y=\sup_t\|y_t\|\), which is finite by Section 1. Monotonicity and Lipschitzness give \(\langle\Delta F,u_t\rangle\le0\) and \(\|\Delta F\|\le\|u_t\|/n\). Thus the first summand has squared norm at most \((1+n^{-3})\|u_t\|^2\), using the exact product \((1+1/n)(1-1/n+1/n^2)=1+n^{-3}\).
+
+In the cross term with \((1-s_n)y_{t+1}\), the portion involving \(u_t\), rather than \(\Delta F\), is
 \[
-u_j=-\frac{i\gamma}{\sqrt{j+\gamma}}
-+\frac{\gamma(\gamma-1/2)}{j+\gamma}.
+c_n(\|y_{t+1}\|^2-\|y_t\|^2)+c_n\|u_t\|^2/n^2,
+\qquad
+c_n=n(s_n-1)s_n(1-1/n)=1/2+O(n^{-1}).
 \]
-Expansion of \(u_{j+1}\) shows that the defect
+This identity follows by squaring \(y_t=y_{t+1}+u_t/n\). Replacing \(c_n\) by \(1/2\) in the difference term costs at most \(O(Y\|u_t\|/n^2)\). The cross term involving \(\Delta F\) is \(O(Y\|u_t\|/n^{3/2})\); the squared anchor term is \(O(Y^2/n^2)\). Consequently, for \(E_t=\|u_t\|^2-\|y_t\|^2/2\),
 \[
-e_j=a_j u_j+\frac{\gamma}{j+\gamma}-u_{j+1}
+E_{t+1}\le E_t+C n^{-3/2}(\|u_t\|^2+Y^2).
 \]
-is \(O(j^{-2})\), locally uniformly: the first term of \(u_j\) cancels the \(j^{-1}\) forcing and the second cancels the \(i\gamma(\gamma-1/2)j^{-3/2}\) defect. Thus
+Set \(W_t=E_t+3Y^2/2\ge\|u_t\|^2+Y^2\). Then \(W_{t+1}\le(1+C n^{-3/2})W_t\); this product is bounded. Thus \(u_t\) is bounded, and \(\sqrt n F(z_t)=u_t-y_t\) proves the squared-residual rate \(O(1/t)\).
+
+## 4. Rotation is sharp at every \(1/2<\gamma<1\)
+
+Keep the rotation of Section 2 and use \(s=\gamma-1/2\), \(n=j+\gamma\), and the comparison trajectory
 \[
-C(\gamma)=z_1-u_1+\sum_{j\ge1}e_j/P_{j+1}
+w_j=-i\gamma/\sqrt n+\gamma s/n.
 \]
-is holomorphic on the strip, since the summands are locally bounded by a summable power \(O(j^{\max\Re\gamma-5/2})\). Moreover \((z_t-u_t)/P_t\to C(\gamma)\). The previous section and \(u_t/P_t\to0\) for real \(0<\gamma<1\) show \(C(\gamma)\ne0\) on \((0,1/2]\). The identity theorem gives isolated zeros, so there are only finitely many real zeros in \((1/2,1)\), whose closure lies inside the strip. For real \(\gamma<1\) outside these possible exceptions, \(z_t=P_t(C(\gamma)+o(1))\), and therefore \(\|G(z_t)\|^2=\Theta(t^{1-2\gamma})\). At \(\gamma=1\), the same convergent series gives \(z_t=O(t^{-1/2})\) for this example, not for the general class.
+Its defect \(\epsilon_j=a_j w_j+\gamma/n-w_{j+1}\) has components
+\[
+\Re\epsilon_j=\gamma s[n/(n+1)-\gamma]/n^2,\qquad
+\Im\epsilon_j=\gamma[1/(2n^{3/2})-1/\sqrt n+1/\sqrt{n+1}].
+\]
+For \(\gamma\in[1/2,1]\), Taylor's upper bound for \((1+x)^{-2s}\) at zero has quadratic coefficient \(s(2s+1)=2s\gamma\le\gamma^2\). Hence
+\[
+|a_j|^2\ge(1+1/n)^{-2s},\qquad
+|P_{j+1}|^{-1}\le[(n+1)/(1+\gamma)]^s\le\sqrt{10/9}\sqrt n.
+\]
+The real defect is bounded by \((1/6)n^{-2}\). For \(\gamma\le3/4\), use \(\gamma s\le3/16\) and \(|n/(n+1)-\gamma|\le1/2\). For \(\gamma\ge3/4\), the positive difference is at most \(1/4\); its negative is at most \(\gamma-(1+\gamma)/(2+\gamma)\le1/3\). The imaginary defect is bounded by \((3/8)n^{-5/2}\) by Taylor's theorem. Convexity on centered unit intervals gives \(\sum_{j\ge1}(j+\gamma)^{-3/2}\le2\) and \(\sum_{j\ge1}(j+\gamma)^{-2}\le1\). Thus
+\[
+\sum_{j\ge1}|\epsilon_j/P_{j+1}|
+\le \sqrt{10/9}\,(1/3+3/8)<3/4.
+\]
+Variation of constants gives \((z_t-w_t)/P_t=z_1-w_1+\sum_{j<t}\epsilon_j/P_{j+1}\). Its limit has positive real part, since \(\Re(z_1-w_1)\ge3/4\). For \(s<1/2\), \(|P_t|=\Theta(t^{-s})\) by summing logarithms and \(w_t=o(|P_t|)\). Therefore \(\|G(z_t)\|^2=\Theta(t^{1-2\gamma})\) for every fixed \(\gamma\in(1/2,1)\). This removes the possible exceptions of the earlier analytic argument.
+
+## 5. A scalar sharpness witness for the fast-rate range
+
+Take \(F(x)=x\), \(K=1\), \(x_0=1\). With \(n=t+\gamma\), the update is the affine map \(T_n(x)=(1-\gamma/n-1/\sqrt n)x+\gamma/n\). For \(b_n=\gamma/(2\sqrt n)\) and all sufficiently large \(n\), its coefficient is nonnegative and \(T_n(b_n)\ge b_n\ge b_{n+1}\). Any deficit below this barrier at the initial tail index decays under the product of the coefficients, which is bounded by \(\exp(-c\sqrt n)\) up to a fixed factor since the coefficients are at most \(1-1/\sqrt n\). Thus \(x_t\ge b_n-o(n^{-1/2})\). For every fixed \(\gamma\ge1\) this gives \(\Omega(1/t)\) squared residual, matching Sections 1 and 3.
+
+The endpoint and sharpness arguments were checked independently in-house. These are mathematical proofs, not formal verification in Lean. Claims are about this fixed schedule and operator class, not uniqueness of a tuning choice or priority in the literature.
