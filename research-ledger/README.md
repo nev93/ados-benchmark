@@ -1,0 +1,32 @@
+# ADOS research-challenge ledger
+
+**Which tasks become solvable when the prompt changes, and at what cost?** This is an evidence ledger, not a human-vs-model leaderboard. Research sources establish why a task is of interest and how to check it; they do not establish that its authors tried the same model task, or that a model surpassed them.
+
+There are **no independently verified ADOS-over-Carbon wins on public research challenges** in this ledger yet. The starter entries below show the distinction between an observed run, a rejected self-check, and a controlled comparison. The existing ladder results remain separate.
+
+## Calibration runs
+
+| Task | Model and setting | Elapsed | Outcome | What the evidence supports |
+|---|---|---:|---|---|
+| Baba Is You, mutable rules | Carbon High, Antigravity parent session | 1h 27m 51s wall-clock | No WIN recorded | Historical observation. The turn included work beyond a clean solve; not a matched no-ADOS control. |
+| Same Baba challenge, model-transcribed board | Hydrogen High + baseline ADOS, Antigravity | 16m 41s active after resume; 53m 31s wall-clock | Self-replay: WIN at move 249. Screenshot-based check: 0/24 configurations reached WIN. | At move 10 the route enters a cell occupied by a wall in the screenshot-based checker. Not counted as a solve. No native replay recorded. |
+| Baba Is You | Neon High + baseline ADOS, proposed Antigravity one-shot | Not launched | Setup blocked | Model selection and prompt-delivery conditions were not available as specified. Not a solver failure. |
+| Reasoning ladder tiers 1–2 | Neon High, ADOS vs length-matched control | Not logged | 12/12 vs 12/12 | [Published paired ceiling result](../blinded-ab/results/gemini-neon-high/); not evidence of a gain. |
+
+The Antigravity entries summarize historical logs and source audits, with raw local paths, solver outputs, and private prompts withheld. They are labeled differently from the public ladder artifacts. The two Baba timings are not comparable solve times.
+
+## Research challenge intake
+
+| Public source | Proposed test | Status |
+|---|---|---|
+| [Determination of the fifth Busy Beaver value](https://arxiv.org/abs/2509.12337), Sterin and the bbchallenge collaboration | Use a scoped machine-behavior subproblem with an independently checked certificate. Use a fresh variant when possible. Do not score recall of the published BB(5) value as solving the research problem. | Candidate source; no task frozen and no run yet. |
+
+## Entry and promotion rules
+
+1. Freeze the task, admissible inputs, verifier, prompt revision, model/tools, scoring rules, and budget before a scored run. Put answers and reference code out of solver reach. For public originals, call this *solution withheld at run time*, not training-set blindness. Label transformed tasks as derivatives.
+2. Log every scheduled attempt, including failures, invalid self-passes, timeouts, and blocked launches. Record elapsed wall time, time to the first externally checked checkpoint if instrumented, and tokens or cost only when measured. Interrupted active time is a separate field.
+3. A solve must pass an external checker or a proof review against the frozen problem. An exact replay on the solver's own simulator is not an external check.
+4. A **matched ADOS-vs-control win** changes the prompt condition, not the model, tool policy, budget, or task. A model swap is a separate **cross-model comparison** and does not identify a prompt effect. Report both directions and ties; do not drop cases where the control succeeds.
+5. Publish a replayable certificate or scoped evidence link before putting a positive result in the verified table. Do not publish private prompts, credentials, or outputs that expose them.
+
+[Machine-readable run records](runs.csv) · [Research source queue](sources.csv)

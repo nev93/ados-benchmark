@@ -8,10 +8,12 @@ Michał Łacina — [GitHub](https://github.com/nev93) · [LinkedIn](https://www
 
 ## Results
 
+[Research-challenge ledger](research-ledger/): run times, evidence grades, and public research sources. Exploratory runs are kept separate from the matched ladder.
+
 - A matched-condition pilot of the **Phase 0 suite** on Kaggle Community Benchmarks (no system prompt, structured chain-of-thought, a short “discovery” baseline, a length-matched control, and ADOS) scored **100% in every condition**. The suite could not separate the prompts. The per-item table and model names from that pilot are not in this checkout ([results/README.md](results/README.md)), so treat it as a documented observation, not a published result.
 - A **harder 30-task ladder** (`ab-ladder/`) was built to break that ceiling. A blinded A/B evaluation of ADOS vs a length-matched control, on the **12 tasks in tiers 1–2 with one seed** (24 outputs; not the full 30-task ladder), was run against **gemini-4-neon** (thinking High, max output 1048576, Search grounding off; one independent call per item). Token counts and latency were not logged. ADOS scored **100% (12/12; task-bootstrap 95% CI 100.0–100.0%)**; the control scored **100% (12/12; 100.0–100.0%)**. The primary paired difference (ADOS − control) was **0.0 percentage points** (CI +0.0 to +0.0; two-sided sign-flip p = 1.000; 12 ties). This is a **ceiling result** on these 12 tasks: both conditions solved every item, so they did not differ and the ladder's easier tiers did not separate the prompts on this model. Tiers 3–5 are in progress: responses are being collected; nothing has been graded or unblinded. Protocol, frozen scores, and the table are in [`blinded-ab/results/gemini-neon-high/`](blinded-ab/results/gemini-neon-high/).
 
-No other scores are claimed here.
+No other confirmatory ladder scores are claimed here.
 
 ### How the runs were done
 

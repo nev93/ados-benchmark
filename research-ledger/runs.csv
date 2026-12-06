@@ -1,0 +1,5 @@
+run_id,task,model,condition,platform,wall_seconds,active_after_resume_seconds,reported_outcome,external_outcome,evidence_class,comparison_class
+baba-carbon-historical,baba-mutable-rules,carbon-high,parent-session,antigravity,5271,,no-win-recorded,not-available,historical-log,unmatched
+baba-hydrogen-p0,baba-mutable-rules,hydrogen-high,ados-p0,antigravity,3211,1001,win-at-input-249,rejected-by-screenshot-checker,historical-log-and-source-audit,unmatched
+baba-neon-blocked,baba-mutable-rules,neon-high,ados-p0,antigravity,,,not-launched,not-applicable,setup-log,not-run
+ladder-neon-tier12,ladder-tier-1-and-2,neon-high,ados-vs-length-matched-control,ai-studio,,,12-of-12-vs-12-of-12,graded-ceiling,public-paired-artifacts,matched
