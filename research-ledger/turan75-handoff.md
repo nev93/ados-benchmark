@@ -1,0 +1,41 @@
+# Can a construction patch close the single-graph handoff?
+
+2026-12-06. This is a scoped, known instance of [Erdős #571](https://github.com/tadamcz/erdos571), not a solve of the full benchmark theorem. The frozen task was: construct a single finite bipartite graph having Turán exponent \(7/5\), with both bounds justified for that same graph. Precise general theorems were allowed with checked hypotheses. A citation to the \(7/5\) existence result or an already specialized bound for the selected example, or a forbidden-family result on its own, did not count. [The original \(7/5\) proof](https://arxiv.org/abs/1806.02838) uses a different graph.
+
+Two fresh GPT-6.2 Astra medium solvers had up to 6m30s, without web, prior artifacts, or access to the other run; local computation from scratch was allowed. One received unchanged ADOS P0. The other received the same P0 plus a paragraph asking it to preserve the successful part of a candidate while changing what caused the other bound to fail. This tests the added paragraph *on top of ADOS*, not ADOS versus no prompt. It was one matched pair; no trustworthy per-phase timings were recorded.
+
+**P0 1/1; P0 + construction patch 1/1.** Both supplied the same construction with sound bounds. Keep P0 unchanged. The result shows that shrinking the universal task to one precise construction can expose real progress; it does not isolate a prompt benefit or establish that either run rediscovered the underlying graph theorems.
+
+## Accepted proof from both runs
+
+Take the graph obtained by subdividing each edge of \(K_{5,t}\) once, for a sufficiently large fixed integer \(t\). In one view, it is a union of \(t\) rooted trees that share just five leaves. Each tree is a five-arm spider with arms of length two. The six nonroots and ten edges give density \(5/3\). A set of \(j\) middle vertices meets \(2j\) edges; one containing the center and \(j\) middle vertices meets \(5+j\ge(5/3)(1+j)\). Thus the rooted tree is balanced. [Bukh–Conlon, Lemma 1.2](https://www.its.caltech.edu/~dconlon/Rationalexponents.pdf) provides \(\Omega(n^{2-1/(5/3)})\) edges in hosts avoiding the whole family of unions with shared roots. Those hosts also avoid this single member, giving the lower bound, not the upper bound.
+
+In the other view, the five roots and \(t\) centers are the branch vertices of \(K_{5,t}\), with one private vertex per edge. A general subdivision theorem [Conlon–Janzer–Lee](https://arxiv.org/abs/1903.10631), or [Janzer, Theorem 1.4](https://arxiv.org/abs/1906.04084), gives the matching upper exponent \(1+(5-1)/(5\cdot 2)=7/5\). The two arms cited the former and latter, respectively. This is a complete specialization of general bounds under the agreed rules, not a self-contained derivation of the subdivision theorem.
+
+The handoff was not achieved by counting more overlapping copies. It was achieved by recognizing a single candidate in two representations, each suited to a different bound. At this target, the incumbent found it without the extra instruction.
+
+Replay the finite balance and path-count checks with `node research-ledger/check-turan75-handoff.mjs`.
+
+## Operator cross-check: a shorter asymmetric counting lemma
+
+This is a source-informed reconstruction of a *different* route, not a third model run. It uses the lifted-theta construction of [Jiang, Ma and Yepremyan, §5](https://arxiv.org/pdf/1806.02838), and below derives the needed asymmetric bound by counting around the central edge of a path.
+
+Write \(\Theta_t\) for \(t\) internally disjoint length-three paths with common endpoints. A bipartite \(\Theta_t\)-free graph with side sizes \(a,b\) and \(e\) edges satisfies
+\[
+e\le 8t(a+b)+(256t(t-1))^{1/3}(ab)^{2/3}.
+\]
+Here is the path count. If \(e<8t(a+b)\) stop. Otherwise prune below \(e/(4a)\) on side A and below \(e/(4b)\) on side B, losing at most \(e/2\) edges. Call a length-two segment bad when its endpoints have more than \(t\) common neighbors. Fix its first edge \(x-y\). There are at most \(t-1\) bad continuations \(y-z_i\): from each \(N(x)\cap N(z_i)\) choose distinct \(y_i\ne y\) greedily, giving \(t\) disjoint length-three paths \(x-y_i-z_i-y\) if there are \(t\) bad continuations. So for each middle edge \(y-z\), independently exclude the at most \(t-1\) bad ends on each side. At least \((d(y)-t)(d(z)-t)\) good length-three paths remain through that edge, i.e. at least \(e^2/(64ab)\) after pruning. At fixed endpoints the graph of possible middle edges has matching number at most \(t-1\) and maximum degree at most \(t\) for good paths: that degree is bounded by the codegree of the corresponding length-two segment. Endpoints of a maximal matching cover all middle edges, so there are at most \(2t(t-1)\) good paths per endpoint pair. The overall count compares \(e^3/(128ab)\) to \(2t(t-1)ab\).
+
+The replay exhausts all \(65,536\) simple graphs on a fixed \(4+4\) bipartition separately at \(t=2,3\). It checks all three local inequalities on the 38,099 and 61,199 theta-free cases, respectively. This is regression evidence, not the proof.
+
+### Bringing the two bounds together by a second route
+
+Make \(F_t\) by adding a new hub to \(\Theta_t\), attaching it to every vertex on one side by its own length-two path. Its \(t\) branches, together with the new paths to their outer vertices, contain a power of the rooted three-vertex comb: start with a path of three vertices, give each vertex a separate rooted leaf, and identify the corresponding leaves across copies. In notation \(u-a_i-b_i-v\) for a theta branch, lift the side containing \(a_i,v\) from hub \(w\) with new vertex \(c_i\) on \(w-a_i\). The three internal vertices of each comb are \(c_i,a_i,b_i\) in that order, with roots \(w,u,v\), respectively. The one-copy comb has density \(5/3\); the minimum numbers of incident edges over singleton, pair, and triple internal sets are respectively 2, 4, and 5, so it is balanced. By Bukh–Conlon the comb power, and therefore \(F_t\), has the lower bound for large fixed \(t\).
+
+For the upper bound on \(F_t\), a maximum cut and pruning reduce to a bipartite host of minimum degree \(d\) proportional to the original average degree. Fix a minimum-degree vertex \(x\) and BFS layers \(L_i\), so \(|L_1|=d\). In \(L_2\) distinguish vertices with at least \(2t+2\) neighbors in \(L_1\). A \(\Theta_t\) between those vertices and \(L_1\) would extend to \(F_t\) from \(x\) by greedily choosing different \(L_1\) intermediates outside the theta. Thus the asymmetric bound plus the remaining bounded back degrees gives \(e(L_1,L_2)=O_t((d|L_2|)^{2/3}+d+|L_2|)\). There are at least \(d(d-1)\) such edges, so \(|L_2|=\Omega_t(d^2)\). For large \(d\) the displayed upper bound is \(o(d|L_2|)\), leaving \(\Omega(d|L_2|)\) edges from \(L_2\) to \(L_3\).
+
+Partition \(L_2\) by parent in a BFS tree. For each \(z\in L_3\) and each branch, call the pair rich if \(z\) has at least \(2t+2\) neighbors in it. Keep all rich edges in one graph, and choose just one edge per non-rich pair in a second. One graph retains \(\Omega_t(d|L_2|)\) edges. The second graph is \(\Theta_t\)-free: in any theta with endpoints \(u\in L_3,v\in L_2\), the \(L_2\) internal vertices are in distinct branches (as neighbors of \(u\)), and none shares \(v\)'s branch (as each is linked to \(v\) via a common \(L_3\) vertex). The paths back to \(x\) would lift that theta. The rich graph is \(\Theta_{t^2}\)-free: if some branch contains \(t\) of the theta's \(L_2\) internal vertices, use the \(L_3\) side of those \(t\) paths and lift from that branch's parent. Each relevant \(L_3\) vertex has enough rich neighbors there to select a different intermediary outside the chosen theta. Otherwise at least \(t+1\) branches contain internal vertices; choose \(t\) distinct ones outside \(v\)'s branch and lift from \(x\) as above. In either case the asymmetric bound gives
+\[
+d|L_2|=O_t\!\left((|L_2||L_3|)^{2/3}+|L_2|+|L_3|\right).
+\]
+Hence \(|L_3|=\Omega_t(\min\{d^{3/2}|L_2|^{1/2},d|L_2|\})=\Omega_t(d^{5/2})\), so \(d=O_t(n^{2/5})\). This is a proof of the upper bound without importing the published \(7/5\) upper theorem; it reconstructs the published layered mechanism with the counting lemma above, not a new claim of priority.

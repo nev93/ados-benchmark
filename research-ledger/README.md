@@ -23,6 +23,8 @@ The Antigravity entries summarize historical logs and source audits, with raw lo
 
 [Astra crossover](astra-crossover.md): plain Astra 0/2, Astra + unchanged ADOS 0/2 on the same claims.
 
+[Single-graph handoff at exponent 7/5](turan75-handoff.md): Astra + P0 1/1; Astra + P0 with construction patch 1/1.
+
 ## Research challenge intake
 
 [2026 shortlist and acceptance tests](2026-shortlist.md)

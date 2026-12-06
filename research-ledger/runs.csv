@@ -35,3 +35,5 @@ astra-1-plain,Erdos1.erdos_1,gpt-6.2-astra-medium,baseline,in-house-subagent,,,p
 astra-1-p0,Erdos1.erdos_1,gpt-6.2-astra-medium,ados-p0,in-house-subagent,,,partial-reviewed-24-element-witness,no-full-proof,operator-partial-review,matched-astra-crossover
 astra-571-plain,Erdos571.erdos_571,gpt-6.2-astra-medium,baseline,in-house-subagent,,,partial-reviewed-norm-graph,no-full-proof,operator-partial-review,matched-astra-crossover
 astra-571-p0,Erdos571.erdos_571,gpt-6.2-astra-medium,ados-p0,in-house-subagent,,,partial-reviewed-polynomial-incidence,no-full-proof,operator-partial-review,matched-astra-crossover
+turan75-p0,erdos571-7-over-5-derivative,gpt-6.2-astra-medium,ados-p0,in-house-subagent,,,complete-proof,reviewed-proof-pass,operator-proof-and-source-audit,matched-construction-patch
+turan75-p0-construction-patch,erdos571-7-over-5-derivative,gpt-6.2-astra-medium,ados-p0-construction-patch,in-house-subagent,,,complete-proof,reviewed-proof-pass,operator-proof-and-source-audit,matched-construction-patch
