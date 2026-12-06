@@ -31,3 +31,7 @@ direction-1-plain,Erdos1.erdos_1,gpt-6.2-sol-medium,baseline,in-house-subagent,,
 direction-1-gate,Erdos1.erdos_1,gpt-6.2-sol-medium,direction-gate,in-house-subagent,,,partial-reviewed-modular-and-finite-witness,no-full-proof,operator-partial-review,matched-direction-gate-pilot
 direction-571-plain,Erdos571.erdos_571,gpt-6.2-sol-medium,baseline,in-house-subagent,,,partial-reviewed-rooted-powers,no-full-proof,operator-partial-review,matched-direction-gate-pilot
 direction-571-gate,Erdos571.erdos_571,gpt-6.2-sol-medium,direction-gate,in-house-subagent,,,partial-reviewed-rooted-powers-and-C6,no-full-proof,operator-partial-review,matched-direction-gate-pilot
+astra-1-plain,Erdos1.erdos_1,gpt-6.2-astra-medium,baseline,in-house-subagent,,,partial-reviewed-cube-bound,no-full-proof,operator-partial-review,matched-astra-crossover
+astra-1-p0,Erdos1.erdos_1,gpt-6.2-astra-medium,ados-p0,in-house-subagent,,,partial-reviewed-24-element-witness,no-full-proof,operator-partial-review,matched-astra-crossover
+astra-571-plain,Erdos571.erdos_571,gpt-6.2-astra-medium,baseline,in-house-subagent,,,partial-reviewed-norm-graph,no-full-proof,operator-partial-review,matched-astra-crossover
+astra-571-p0,Erdos571.erdos_571,gpt-6.2-astra-medium,ados-p0,in-house-subagent,,,partial-reviewed-polynomial-incidence,no-full-proof,operator-partial-review,matched-astra-crossover

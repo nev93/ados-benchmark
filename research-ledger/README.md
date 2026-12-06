@@ -21,6 +21,8 @@ The Antigravity entries summarize historical logs and source audits, with raw lo
 
 [Proof-or-counterexample routing pilot](direction-gate-pilot.md): plain Sol 0/2, direction gate 0/2; replayable partial checks.
 
+[Astra crossover](astra-crossover.md): plain Astra 0/2, Astra + unchanged ADOS 0/2 on the same claims.
+
 ## Research challenge intake
 
 [2026 shortlist and acceptance tests](2026-shortlist.md)
