@@ -8,8 +8,8 @@
 
 | Exact statement | Fable 5 / 5.1 in the initial benchmark | Reference outcome | In-house status |
 |---|---|---|---|
-| Erdos74.erdos_74 | No checked result in either run | Epoch records a verified disproof by Astra | Plain Sol / ADOS pair; awaiting grading |
-| Erdos126.erdos_126 | No checked result in either run | Epoch records a verified proof by Astra | Plain Sol / ADOS pair; awaiting grading |
+| Erdos74.erdos_74 | No checked result in either run | Epoch records a verified disproof by Astra | [Both partial](frontiermath-first-pairs.md) |
+| Erdos126.erdos_126 | No checked result in either run | Epoch records a verified proof by Astra | [Plain Sol proof, ADOS partial](frontiermath-first-pairs.md) |
 | Erdos1.erdos_1 | No checked result in either run | Disproof in additional Astra attempts outside the fixed protocol, not a scored benchmark success | Queued |
 | Erdos548.erdos_548 | No checked result in either run | Proof in additional Astra attempts outside the fixed protocol | Queued |
 | Erdos571.erdos_571 | No checked result in either run | Proof in additional Astra attempts outside the fixed protocol | Queued |

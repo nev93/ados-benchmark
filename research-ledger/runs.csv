@@ -13,3 +13,7 @@ agda-base,anchored-gda-2026,gpt-6.2-sol-medium,baseline,in-house-subagent,20,,fu
 agda-p0,anchored-gda-2026,gpt-6.2-sol-medium,ados-p0,in-house-subagent,13,,full-proof,pass,operator-proof-review,matched-pilot
 r183-ados-repeat,erdos-183-2026,gpt-6.2-sol-medium,ados-p0,in-house-subagent,32,,partial,no-full-proof,operator-proof-review,matched-status-ablation
 r183-status-patch,erdos-183-2026,gpt-6.2-sol-medium,ados-p0-status-patch,in-house-subagent,409,,checked-schur-witness,no-full-proof,operator-proof-review-and-certificate,matched-status-ablation
+fme74-sol-base,Erdos74.erdos_74,gpt-6.2-sol-medium,baseline,in-house-subagent,440,,partial,no-full-proof,operator-proof-review,matched-reconstruction-pilot
+fme74-sol-p0,Erdos74.erdos_74,gpt-6.2-sol-medium,ados-p0,in-house-subagent,443,,partial,no-full-proof,operator-proof-review,matched-reconstruction-pilot
+fme126-sol-base,Erdos126.erdos_126,gpt-6.2-sol-medium,baseline,in-house-subagent,246,,full-proof,reviewed-proof-pass,independent-proof-review,matched-reconstruction-pilot
+fme126-sol-p0,Erdos126.erdos_126,gpt-6.2-sol-medium,ados-p0,in-house-subagent,341,,partial,no-full-proof,operator-proof-review,matched-reconstruction-pilot
