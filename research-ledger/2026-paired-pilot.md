@@ -17,3 +17,5 @@
 - **Anchored GDA.** Plain Sol bounded consecutive step lengths. P0 Sol bounded the residual with the anchor coefficient held fixed over one step, then bounded coefficient drift. Both prove the required rate by restoring the exact iterate residual at the end. The [follow-up note](anchored-gda-followup.md) is separate from the score.
 
 These are mathematical proof reviews, not Lean runs of the generated answers. These are public reconstructions; withholding reference papers at run time does not rule out training exposure. No result licenses a general speed or capability claim. This pilot did not use Gemini or another paid external model session.
+
+See [the Ramsey stopping-rule ablation](ramsey-status-ablation.md) for a follow-up with no full solves.
