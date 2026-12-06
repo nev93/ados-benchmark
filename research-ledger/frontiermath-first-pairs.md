@@ -14,3 +14,5 @@ On #74, both arms obtained valid subcases or necessary structural bounds but nev
 On #126, both arms found a sign-bit argument for a logarithmic lower bound. Plain Sol kept the weighted prime-power features, bootstrapping negative inner products into a cubic bound. The ADOS arm then sought a general subexponential bound for unit equations, a sufficient but stronger auxiliary problem, and stalled. One hypothesis to test, not a conclusion from this pair: before broadening a problem, compare which structural information the broader version discards, and whether a quantitative argument still works in the original setting.
 
 The two statements were selected before these attempts from cases with checked public reference answers. Counts must not be projected to all 68 statements. No Gemini quota was used.
+
+See [the structure-retention ablation](structure-retention-pilot.md) for matched follow-up runs with no prompt promotion.

@@ -17,3 +17,9 @@ fme74-sol-base,Erdos74.erdos_74,gpt-6.2-sol-medium,baseline,in-house-subagent,44
 fme74-sol-p0,Erdos74.erdos_74,gpt-6.2-sol-medium,ados-p0,in-house-subagent,443,,partial,no-full-proof,operator-proof-review,matched-reconstruction-pilot
 fme126-sol-base,Erdos126.erdos_126,gpt-6.2-sol-medium,baseline,in-house-subagent,246,,full-proof,reviewed-proof-pass,independent-proof-review,matched-reconstruction-pilot
 fme126-sol-p0,Erdos126.erdos_126,gpt-6.2-sol-medium,ados-p0,in-house-subagent,341,,partial,no-full-proof,operator-proof-review,matched-reconstruction-pilot
+ret126-p0-1,Erdos126.erdos_126,gpt-6.2-sol-medium,ados-p0,in-house-subagent,435,,partial,no-full-proof,operator-proof-review,matched-retention-ablation
+ret126-p0-2,Erdos126.erdos_126,gpt-6.2-sol-medium,ados-p0,in-house-subagent,333,,full-proof,reviewed-proof-pass,independent-proof-review,matched-retention-ablation
+ret126-patch-1,Erdos126.erdos_126,gpt-6.2-sol-medium,ados-p0-retention,in-house-subagent,438,,partial,no-full-proof,operator-proof-review,matched-retention-ablation
+ret126-patch-2,Erdos126.erdos_126,gpt-6.2-sol-medium,ados-p0-retention,in-house-subagent,397,,partial,no-full-proof,operator-proof-review,matched-retention-ablation
+ret548-p0,erdos-548-classical-strict,gpt-6.2-sol-medium,ados-p0,in-house-subagent,83,,partial,no-full-proof,operator-proof-review,matched-retention-ablation
+ret548-patch,erdos-548-classical-strict,gpt-6.2-sol-medium,ados-p0-retention,in-house-subagent,207,,partial-broom-proof,no-full-proof,independent-proof-review,matched-retention-ablation
