@@ -25,6 +25,8 @@ The Antigravity entries summarize historical logs and source audits, with raw lo
 
 [Single-graph handoff at exponent 7/5](turan75-handoff.md): Astra + P0 1/1; Astra + P0 with construction patch 1/1.
 
+[7/5 with the upper bound derived](turan75-derived-upper.md): both arms 1/1; [uniform comb-power coefficient](comb-power-uniform.md) from combining their ideas.
+
 ## Research challenge intake
 
 [2026 shortlist and acceptance tests](2026-shortlist.md)
