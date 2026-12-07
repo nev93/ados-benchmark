@@ -19,6 +19,8 @@ There are **no independently verified ADOS-over-Carbon wins on public research c
 
 The Antigravity entries summarize historical logs and source audits, with raw local paths, solver outputs, and private prompts withheld. They are labeled differently from the public ladder artifacts. The logged Baba timings are not comparable solve times. The separate Neon exploratory route above came from transcript excerpts; it is not the blocked one-shot attempt.
 
+[Cold strict Baba comparison: Astra and Sol, plain vs. ADOS](baba-strict-matched.md): none of four runs produced a verified WIN.
+
 [FrontierMath Erdős cohort](frontiermath-erdos-cohort.md): 68 exact statement IDs with the initial Fable results.
 
 [Proof-or-counterexample routing pilot](direction-gate-pilot.md): plain Sol 0/2, direction gate 0/2; replayable partial checks.
