@@ -12,10 +12,11 @@ There are **no independently verified ADOS-over-Carbon wins on public research c
 |---|---|---:|---|---|
 | Baba Is You, mutable rules | Carbon High, Antigravity parent session | 1h 27m 51s wall-clock | No WIN recorded | Historical observation. The turn included work beyond a clean solve; not a matched no-ADOS control. |
 | Same Baba challenge, model-transcribed board | Hydrogen High + baseline ADOS, Antigravity | 16m 41s active after resume; 53m 31s wall-clock | Self-replay: WIN at move 249. Screenshot-based check: 0/24 configurations reached WIN. | At move 10 the route enters a cell occupied by a wall in the screenshot-based checker. Not counted as a solve. No native replay recorded. |
+| Baba Is You, remote conveyor restoration | Neon + Bottleneck-first ADOS, exploratory | Not verified | 222 concrete inputs; 12/12 permissive variants won, 0/12 push-first variants won | [Independently replayed conditional route](baba-neon.md), not a native-game or matched prompt win. |
 | Baba Is You | Neon High + baseline ADOS, proposed Antigravity one-shot | Not launched | Setup blocked | Model selection and prompt-delivery conditions were not available as specified. Not a solver failure. |
 | Reasoning ladder tiers 1–2 | Neon High, ADOS vs length-matched control | Not logged | 12/12 vs 12/12 | [Published paired ceiling result](../blinded-ab/results/gemini-neon-high/); not evidence of a gain. |
 
-The Antigravity entries summarize historical logs and source audits, with raw local paths, solver outputs, and private prompts withheld. They are labeled differently from the public ladder artifacts. The two Baba timings are not comparable solve times.
+The Antigravity entries summarize historical logs and source audits, with raw local paths, solver outputs, and private prompts withheld. They are labeled differently from the public ladder artifacts. The logged Baba timings are not comparable solve times. The separate Neon exploratory route above came from transcript excerpts; it is not the blocked one-shot attempt.
 
 [FrontierMath Erdős cohort](frontiermath-erdos-cohort.md): 68 exact statement IDs with the initial Fable results.
 

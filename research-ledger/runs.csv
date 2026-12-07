@@ -1,6 +1,7 @@
 run_id,task,model,condition,platform,wall_seconds,active_after_resume_seconds,reported_outcome,external_outcome,evidence_class,comparison_class
 baba-carbon-historical,baba-mutable-rules,carbon-high,parent-session,antigravity,5271,,no-win-recorded,not-available,historical-log,unmatched
 baba-hydrogen-p0,baba-mutable-rules,hydrogen-high,ados-p0,antigravity,3211,1001,win-at-input-249,rejected-by-screenshot-checker,historical-log-and-source-audit,unmatched
+baba-neon-route-222,baba-mutable-rules,neon,ados-bottleneck-first,,,,conditional-win-at-input-222,12-of-12-permissive-0-of-12-push-first,independent-conditional-replay,unmatched
 baba-neon-blocked,baba-mutable-rules,neon-high,ados-p0,antigravity,,,not-launched,not-applicable,setup-log,not-run
 ladder-neon-tier12,ladder-tier-1-and-2,neon-high,ados-vs-length-matched-control,ai-studio,,,12-of-12-vs-12-of-12,graded-ceiling,public-paired-artifacts,matched
 r125-base,erdos-125-2026,gpt-6.2-sol-medium,baseline,in-house-subagent,242,,full-proof,pass,operator-proof-review,matched-pilot

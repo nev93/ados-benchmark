@@ -1,6 +1,10 @@
 # ados-benchmark
 
-Seeded reasoning tasks and matched-condition A/B evaluation of a structured system prompt (ADOS v1.0) against simpler baselines.
+**Can better instructions help a model make a useful move when more search does not?** ADOS is a structured approach to tool-using reasoning: identify the assumption blocking progress, test it with a concrete action, and produce a result someone else can replay.
+
+**Start with the [Baba Is You case study](research-ledger/baba-neon.md).** Neon with an ADOS variant found a way to let a second character restore the conveyor rule while the player stayed outside. It produced 222 concrete inputs; in a separate historical session, Carbon recorded no win. Independent simulator replay accepted the route under one ice rule and rejected it under another. That is a promising route discovery, not a verified native-game win or a controlled Neon-versus-Carbon result.
+
+**Then see the [matched experiment](blinded-ab/results/gemini-neon-high/).** ADOS and a length-matched control both scored 12/12 on Neon. That block could not distinguish them. The exploratory case motivates a harder test; it does not substitute for one.
 
 The ADOS prompt itself is **not** in this repository. See [prompts/README.md](prompts/README.md) if you want to add it locally.
 
