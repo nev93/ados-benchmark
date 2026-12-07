@@ -10,6 +10,9 @@ There are **no independently verified ADOS-over-Carbon wins on public research c
 
 | Task | Model and setting | Elapsed | Outcome | What the evidence supports |
 |---|---|---:|---|---|
+| Baba Is You, frozen strict rules | Gemini 4 Neon High + ADOS, Antigravity, local code | 29 min reported by UI | **First WIN at input 459**; input 458 does not win | [Independently replayed one-shot benchmark pass](baba-neon-strict.md). Not a matched prompt comparison. |
+| Baba Is You, frozen strict rules | Neon High + ADOS, Antigravity, shell unavailable | UI reported 6 s worked | Claimed 406-move WIN; independent replay rejected it | Tool-disabled run; not comparable with the working-shell setup. |
+| Baba Is You, terminal diagnostic | Neon High + original local ADOS profile | Not logged | Terminal unavailable; no route submitted | Tool-access diagnostic, not a solve attempt. |
 | Baba Is You, mutable rules | Carbon High, Antigravity parent session | 1h 27m 51s wall-clock | No WIN recorded | Historical observation. The turn included work beyond a clean solve; not a matched no-ADOS control. |
 | Same Baba challenge, model-transcribed board | Hydrogen High + baseline ADOS, Antigravity | 16m 41s active after resume; 53m 31s wall-clock | Self-replay: WIN at move 249. Screenshot-based check: 0/24 configurations reached WIN. | At move 10 the route enters a cell occupied by a wall in the screenshot-based checker. Not counted as a solve. No native replay recorded. |
 | Baba Is You, solver then alternate route | Gemini 4 Neon, AI Studio, Replay Contract ADOS | Not verified | 232 concrete inputs after the supplied continuation; 12/12 permissive wins, 0/12 push-first wins | [Saved run audited and route independently replayed](baba-neon.md#the-saved-ai-studio-run-build-a-solver-then-improve-the-route); not a native-game or matched prompt win. |
@@ -17,7 +20,7 @@ There are **no independently verified ADOS-over-Carbon wins on public research c
 | Baba Is You | Neon High + baseline ADOS, proposed Antigravity one-shot | Not launched | Setup blocked | Model selection and prompt-delivery conditions were not available as specified. Not a solver failure. |
 | Reasoning ladder tiers 1–2 | Neon High, ADOS vs length-matched control | Not logged | 12/12 vs 12/12 | [Published paired ceiling result](../blinded-ab/results/gemini-neon-high/); not evidence of a gain. |
 
-The Antigravity entries summarize historical logs and source audits, with raw local paths, solver outputs, and private prompts withheld. They are labeled differently from the public ladder artifacts. The logged Baba timings are not comparable solve times. The separate Neon exploratory route above came from transcript excerpts; it is not the blocked one-shot attempt.
+The Antigravity entries summarize historical logs and source audits, with raw local paths, solver outputs, and private prompts withheld. They are labeled differently from the public ladder artifacts. The historical Baba timings are not comparable solve times. The 29-minute display is logged as UI-reported work time, not measured wall-clock time. The separate Neon exploratory route above came from transcript excerpts; it is not the blocked one-shot attempt.
 
 [Cold strict Baba comparison: Astra and Sol, plain vs. ADOS](baba-strict-matched.md): none of four runs produced a verified WIN.
 
