@@ -2,9 +2,11 @@
 
 **Can better instructions help a model make a useful move when more search does not?** ADOS is a structured approach to tool-using reasoning: identify the assumption blocking progress, test it with a concrete action, and produce a result someone else can replay.
 
-**Start with the [Baba Is You case study](research-ledger/baba-neon.md).** In a saved AI Studio run, Gemini 4 Neon built an executable solver. After a continuation it found a cleaner handoff: Keke restored the conveyor rule while Baba stayed outside. The model emitted 232 concrete inputs, which reached WIN in an independent simulator only under a permissive ice rule. This is useful route discovery, not a verified native-game win. An earlier Neon trace found a separate 222-input conditional route, while a historical Carbon session recorded no win. These were not matched model or prompt comparisons.
+**Start with the [strict-rule Baba Is You solve](research-ledger/baba-neon-strict.md).** Gemini 4 Neon High used local code and reached the first WIN on input 459 in one attempt. Antigravity reported 29 minutes. An independent replay passed all 459 inputs and rejected the 458-input prefix. This is a benchmark win with ADOS, not a native-game claim or evidence that ADOS caused the win. The matched Carbon run is pending.
 
-**Then see the [matched experiment](blinded-ab/results/gemini-neon-high/).** ADOS and a length-matched control both scored 12/12 on Neon. That block could not distinguish them. The exploratory case motivates a harder test; it does not substitute for one.
+**Earlier exploratory runs:** see the [original Baba case study](research-ledger/baba-neon.md) for conditional routes and why they were not counted under the strict rules.
+
+**Then see the [matched experiment](blinded-ab/results/gemini-neon-high/).** ADOS and a length-matched control both scored 12/12 on Neon. That block could not distinguish them. The Baba solve shows what a single run achieved; it does not substitute for the A/B comparison.
 
 The ADOS prompt itself is **not** in this repository. See [prompts/README.md](prompts/README.md) if you want to add it locally.
 
