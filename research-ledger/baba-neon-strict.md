@@ -14,9 +14,9 @@
 
 The model received the strict rules before the run, could write and run local code, and was instructed not to use the web, previous runs, or other models. The repaired local agent profile was checked with a real shell command before the solve. An earlier session without shell access returned 406 moves that failed replay and is not a matched model comparison. The strict replay uses rule snapshots at the start of each tick for movement and a same-tick MOVE reversal when blocked; the 459-input route did not pass the delayed-reversal or immediate MOVE-activation alternatives tested.
 
-## Verified endpoints; Carbon’s prompt condition is disputed
+## Verified endpoints; Carbon attempt excluded from controls
 
-Both submissions targeted the same starting board and written rules. I graded both routes outside the models’ own simulators. The Carbon launch UI displayed `ados-local-tools`; the operator reports Carbon ran as the no-ADOS control. The UI selection does not establish what was injected into the run. Until run-level evidence settles the prompt condition, do not classify this pair as either a matched-prompt comparison or a verified no-ADOS control.
+Both submissions targeted the same starting board and written rules. I graded both routes outside the models’ own simulators. The requested Carbon condition was the stock agent with no ADOS. During launch, the assistant selected `ados-local-tools` instead. That was a setup error, not a change to the requested protocol. The UI selection does not establish which instructions Carbon actually received. This run is excluded from the control comparison; the endpoint below is retained as a record of the misconfigured attempt.
 
 | Model | Antigravity “Worked for” | What independent replay established |
 | --- | ---: | --- |
