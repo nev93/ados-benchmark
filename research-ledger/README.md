@@ -11,6 +11,7 @@ There are **no independently verified ADOS-over-Carbon wins on public research c
 | Task | Model and setting | Elapsed | Outcome | What the evidence supports |
 |---|---|---:|---|---|
 | Baba Is You, frozen strict rules | Gemini 4 Neon High + ADOS, Antigravity, local code | 29 min reported by UI | **First WIN at input 459**; input 458 does not win | [Independently replayed one-shot benchmark pass](baba-neon-strict.md). Not a matched prompt comparison. |
+| Baba Is You, frozen strict rules | Gemini 4 Carbon High + ADOS, Antigravity, local code | 56 min reported by fully loaded UI | 244 valid moves; no WIN | [Same board, profile and tools as Neon](baba-neon-strict.md). One run per model, not a prompt control. |
 | Baba Is You, frozen strict rules | Neon High + ADOS, Antigravity, shell unavailable | UI reported 6 s worked | Claimed 406-move WIN; independent replay rejected it | Tool-disabled run; not comparable with the working-shell setup. |
 | Baba Is You, terminal diagnostic | Neon High + original local ADOS profile | Not logged | Terminal unavailable; no route submitted | Tool-access diagnostic, not a solve attempt. |
 | Baba Is You, mutable rules | Carbon High, Antigravity parent session | 1h 27m 51s wall-clock | No WIN recorded | Historical observation. The turn included work beyond a clean solve; not a matched no-ADOS control. |
@@ -20,7 +21,7 @@ There are **no independently verified ADOS-over-Carbon wins on public research c
 | Baba Is You | Neon High + baseline ADOS, proposed Antigravity one-shot | Not launched | Setup blocked | Model selection and prompt-delivery conditions were not available as specified. Not a solver failure. |
 | Reasoning ladder tiers 1–2 | Neon High, ADOS vs length-matched control | Not logged | 12/12 vs 12/12 | [Published paired ceiling result](../blinded-ab/results/gemini-neon-high/); not evidence of a gain. |
 
-The Antigravity entries summarize historical logs and source audits, with raw local paths, solver outputs, and private prompts withheld. They are labeled differently from the public ladder artifacts. The historical Baba timings are not comparable solve times. The 29-minute display is logged as UI-reported work time, not measured wall-clock time. The separate Neon exploratory route above came from transcript excerpts; it is not the blocked one-shot attempt.
+The Antigravity entries summarize historical logs and source audits, with raw local paths, solver outputs, and private prompts withheld. They are labeled differently from the public ladder artifacts. The historical Baba timings are not comparable solve times. The 29- and 56-minute displays are UI-reported work labels, not measured wall-clock times or comparable solve times. The separate Neon exploratory route above came from transcript excerpts; it is not the blocked one-shot attempt.
 
 [Cold strict Baba comparison: Astra and Sol, plain vs. ADOS](baba-strict-matched.md): none of four runs produced a verified WIN.
 
