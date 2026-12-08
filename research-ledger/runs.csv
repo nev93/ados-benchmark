@@ -41,6 +41,7 @@ turan75-p0,erdos571-7-over-5-derivative,gpt-6.2-astra-medium,ados-p0,in-house-su
 turan75-p0-construction-patch,erdos571-7-over-5-derivative,gpt-6.2-astra-medium,ados-p0-construction-patch,in-house-subagent,,,complete-proof,reviewed-proof-pass,operator-proof-and-source-audit,matched-construction-patch
 turan75-derived-p0,erdos571-7-over-5-derived-upper,gpt-6.2-astra-medium,ados-p0,in-house-subagent,,,complete-proof,reviewed-proof-pass,operator-proof-and-source-audit,matched-derived-upper
 turan75-derived-p0-construction-patch,erdos571-7-over-5-derived-upper,gpt-6.2-astra-medium,ados-p0-construction-patch,in-house-subagent,,,complete-proof,reviewed-proof-pass,operator-proof-and-source-audit,matched-derived-upper
-baba-neon-strict-459,baba-mutable-rules,neon-high,ados-local-tools,antigravity,,,win-at-input-459,first-win-at-input-459,independent-strict-replay,unmatched-model-outcome
+baba-neon-strict-459,baba-mutable-rules,neon-high,ados-local-tools,antigravity,,,win-at-input-459,first-win-at-input-459,independent-strict-replay,matched-setup-cross-model-single-pair
+baba-carbon-strict-244,baba-mutable-rules,carbon-high,ados-local-tools,antigravity,,,partial-244-inputs,no-win-244-valid-inputs,independent-strict-replay,matched-setup-cross-model-single-pair
 baba-neon-strict-no-shell-406,baba-mutable-rules,neon-high,ados-shell-unavailable,antigravity,,,claimed-win-at-input-406,no-win,saved-run-and-independent-strict-replay,tool-unavailable
 baba-neon-terminal-diagnostic,baba-mutable-rules,neon-high,ados-terminal-preflight,antigravity,,,tool-unavailable,not-applicable,tool-access-diagnostic,not-a-solve
