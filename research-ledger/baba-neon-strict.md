@@ -14,9 +14,9 @@
 
 The model received the strict rules before the run, could write and run local code, and was instructed not to use the web, previous runs, or other models. The repaired local agent profile was checked with a real shell command before the solve. An earlier session without shell access returned 406 moves that failed replay and is not a matched model comparison. The strict replay uses rule snapshots at the start of each tick for movement and a same-tick MOVE reversal when blocked; the 459-input route did not pass the delayed-reversal or immediate MOVE-activation alternatives tested.
 
-## Matched setup, different endpoints
+## Verified endpoints; Carbon’s prompt condition is disputed
 
-I used the same starting board, written rules, ADOS profile, local-tool policy, and 60-minute cap in two fresh Antigravity runs. The model was the planned change. I graded both routes outside the model's own simulator.
+Both submissions targeted the same starting board and written rules. I graded both routes outside the models’ own simulators. The Carbon launch UI displayed `ados-local-tools`; the operator reports Carbon ran as the no-ADOS control. The UI selection does not establish what was injected into the run. Until run-level evidence settles the prompt condition, do not classify this pair as either a matched-prompt comparison or a verified no-ADOS control.
 
 | Model | Antigravity “Worked for” | What independent replay established |
 | --- | ---: | --- |
@@ -25,7 +25,7 @@ I used the same starting board, written rules, ADOS profile, local-tool policy, 
 
 Carbon finished on its own and returned a partial, not a claimed win. It had staged two words of `ROCK IS PUSH`. The unresolved transition was placing the third while preserving Baba's way out. That is an observed endpoint, not proof that this route had no continuation.
 
-The 56-minute figure is the UI label after the complete 135-entry conversation log loaded; it also appeared in the desktop UI. Earlier partial loads displayed lower values for the same response. These are rounded UI work labels, not independently measured wall-clock times. Carbon has no observed time to WIN. One trial per model under the same prompt does not estimate a win rate, establish a model ranking, or test whether ADOS helps.
+The 56-minute figure is the UI label after the complete 135-entry conversation log loaded; it also appeared in the desktop UI. Earlier partial loads displayed lower values for the same response. These are rounded UI work labels, not independently measured wall-clock times. Carbon has no observed time to WIN. These two outcomes do not estimate a win rate, establish a model ranking, or isolate an ADOS effect.
 
 SHA-256 fingerprints of the retained inputs and output (raw bytes; output includes `KEYS=` and a trailing LF):
 
