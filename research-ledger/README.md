@@ -11,7 +11,7 @@ There are **no independently verified ADOS-over-Carbon wins on public research c
 | Task | Model and setting | Elapsed | Outcome | What the evidence supports |
 |---|---|---:|---|---|
 | Baba Is You, frozen strict rules | Gemini 4 Neon High + ADOS, Antigravity, local code | 29 min reported by UI | **First WIN at input 459**; input 458 does not win | [Independently replayed one-shot benchmark pass](baba-neon-strict.md). Not a matched prompt comparison. |
-| Baba Is You, frozen strict rules | Gemini 4 Carbon High + ADOS, Antigravity, local code | 56 min reported by fully loaded UI | 244 valid moves; no WIN | [Same board, profile and tools as Neon](baba-neon-strict.md). One run per model, not a prompt control. |
+| Baba Is You, frozen strict rules | Gemini 4 Carbon High, prompt condition disputed, Antigravity, local code | 56 min reported by fully loaded UI | 244 valid moves; no WIN | [Same frozen task; Carbon’s effective prompt is unverified](baba-neon-strict.md). |
 | Baba Is You, frozen strict rules | Neon High + ADOS, Antigravity, shell unavailable | UI reported 6 s worked | Claimed 406-move WIN; independent replay rejected it | Tool-disabled run; not comparable with the working-shell setup. |
 | Baba Is You, terminal diagnostic | Neon High + original local ADOS profile | Not logged | Terminal unavailable; no route submitted | Tool-access diagnostic, not a solve attempt. |
 | Baba Is You, mutable rules | Carbon High, Antigravity parent session | 1h 27m 51s wall-clock | No WIN recorded | Historical observation. The turn included work beyond a clean solve; not a matched no-ADOS control. |
