@@ -2,7 +2,7 @@
 
 **Which tasks become solvable when the prompt changes, and at what cost?** This is an evidence ledger, not a human-vs-model leaderboard. Research sources establish why a task is of interest and how to check it; they do not establish that its authors tried the same model task, or that a model surpassed them.
 
-There are **no independently verified ADOS-over-Carbon wins on public research challenges** in this ledger yet. The starter entries below show the distinction between an observed run, a rejected self-check, and a controlled comparison. The existing ladder results remain separate.
+I log passes, failures, and runs with no submission separately. The Baba case study tracks one replayed win and a stock-agent run that reached its cutoff without submitting a route. The ladder is where I compare prompts on the same model.
 
 [First 2026 paired reconstruction results](2026-paired-pilot.md): Sol 3/4 plain, 3/4 with ADOS.
 
@@ -11,7 +11,8 @@ There are **no independently verified ADOS-over-Carbon wins on public research c
 | Task | Model and setting | Elapsed | Outcome | What the evidence supports |
 |---|---|---:|---|---|
 | Baba Is You, frozen strict rules | Gemini 4 Neon High + ADOS, Antigravity, local code | 29 min reported by UI | **First WIN at input 459**; input 458 does not win | [Independently replayed one-shot benchmark pass](baba-neon-strict.md). Not a matched prompt comparison. |
-| Baba Is You, frozen strict rules | Gemini 4 Carbon High, prompt condition disputed, Antigravity, local code | 56 min reported by fully loaded UI | 244 valid moves; no WIN | [Same frozen task; Carbon’s effective prompt is unverified](baba-neon-strict.md). |
+| Baba Is You, frozen strict rules | Gemini 4 Carbon High, stock Main Agent, Antigravity, local code | 60 min cutoff; background task cancelled at 61 min 21 s | No final move sequence by cutoff; nothing to score | [Stock control, same frozen task](baba-neon-strict.md#stock-carbon-high-no-submission-by-cutoff). Cross-model and cross-profile comparison with the Neon win. |
+| Baba Is You, frozen strict rules | Gemini 4 Carbon High, earlier custom-profile selection, Antigravity, local code | 56 min reported by fully loaded UI | 244 valid moves; no WIN | [Earlier run, excluded from stock control](baba-neon-strict.md#earlier-carbon-partial-excluded-from-the-stock-condition). |
 | Baba Is You, frozen strict rules | Neon High + ADOS, Antigravity, shell unavailable | UI reported 6 s worked | Claimed 406-move WIN; independent replay rejected it | Tool-disabled run; not comparable with the working-shell setup. |
 | Baba Is You, terminal diagnostic | Neon High + original local ADOS profile | Not logged | Terminal unavailable; no route submitted | Tool-access diagnostic, not a solve attempt. |
 | Baba Is You, mutable rules | Carbon High, Antigravity parent session | 1h 27m 51s wall-clock | No WIN recorded | Historical observation. The turn included work beyond a clean solve; not a matched no-ADOS control. |
@@ -21,7 +22,7 @@ There are **no independently verified ADOS-over-Carbon wins on public research c
 | Baba Is You | Neon High + baseline ADOS, proposed Antigravity one-shot | Not launched | Setup blocked | Model selection and prompt-delivery conditions were not available as specified. Not a solver failure. |
 | Reasoning ladder tiers 1–2 | Neon High, ADOS vs length-matched control | Not logged | 12/12 vs 12/12 | [Published paired ceiling result](../blinded-ab/results/gemini-neon-high/); not evidence of a gain. |
 
-The Antigravity entries summarize historical logs and source audits, with raw local paths, solver outputs, and private prompts withheld. They are labeled differently from the public ladder artifacts. The historical Baba timings are not comparable solve times. The 29- and 56-minute displays are UI-reported work labels, not measured wall-clock times or comparable solve times. The separate Neon exploratory route above came from transcript excerpts; it is not the blocked one-shot attempt.
+The Antigravity entries summarize historical logs and source audits, with raw local paths, solver outputs, and private prompts withheld. They are labeled differently from the public ladder artifacts. The historical Baba timings are not comparable solve times. The 29- and 56-minute displays are UI-reported work labels. The later stock Carbon cutoff and cancellation are wall-clock events, not solve times. The separate Neon exploratory route above came from transcript excerpts; it is not the blocked one-shot attempt.
 
 [Cold strict Baba comparison: Astra and Sol, plain vs. ADOS](baba-strict-matched.md): none of four runs produced a verified WIN.
 
