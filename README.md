@@ -1,12 +1,12 @@
 # ados-benchmark
 
-**Can better instructions help a model make a useful move when more search does not?** ADOS is a structured approach to tool-using reasoning: identify the assumption blocking progress, test it with a concrete action, and produce a result someone else can replay.
+I test whether changing a prompt changes which problems a model can solve. ADOS asks the model to test the rule its plan depends on before spending time searching for a solution.
 
-**[One board, two model runs](research-ledger/baba-neon-strict.md).** I tested Gemini 4 Neon High and Carbon High on the same written task. Carbon’s effective prompt is not verified. Independent replay found a WIN on Neon’s 459th move. Carbon returned a valid 244-move partial without a WIN. One run per model; this tests what happened in those runs, not whether the ADOS prompt improved either model.
+On a [Baba Is You benchmark](research-ledger/baba-neon-strict.md), Gemini 4 Neon High with ADOS produced a move sequence that an independent checker replayed to its first win on move 459. On the same board, task and written rules, stock Carbon High submitted no final move sequence by the 60-minute cutoff. The model and agent profile both changed between runs, so this comparison does not isolate ADOS’s effect.
+
+**[Matched prompt experiment](blinded-ab/results/gemini-neon-high/).** ADOS and a length-matched control both scored 12/12 on Neon. That block could not distinguish them. The Baba solve shows what a single run achieved; it does not substitute for the A/B comparison.
 
 **Earlier exploratory runs:** see the [original Baba case study](research-ledger/baba-neon.md) for conditional routes and why they were not counted under the strict rules.
-
-**Then see the [matched experiment](blinded-ab/results/gemini-neon-high/).** ADOS and a length-matched control both scored 12/12 on Neon. That block could not distinguish them. The Baba solve shows what a single run achieved; it does not substitute for the A/B comparison.
 
 The ADOS prompt itself is **not** in this repository. See [prompts/README.md](prompts/README.md) if you want to add it locally.
 
@@ -54,7 +54,7 @@ Each item is ticked only in the commit that adds its artefact. Dates are targets
 ## Scope notes
 
 - The public answer keys mean the ladder is **not** a hidden test set. v2 uses a committed, later-revealed seed for that reason.
-- Everything above is a measurement of one prompt against a length-matched control. No claim is made beyond the models and tasks actually run.
+- The ladder’s prompt comparison holds the model fixed and uses a length-matched control. The Baba case study reports separate runs on a frozen task. Neither generalizes beyond the models and tasks tested.
 
 ## What’s in the repo
 
