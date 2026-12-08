@@ -2,7 +2,7 @@
 
 **Can better instructions help a model make a useful move when more search does not?** ADOS is a structured approach to tool-using reasoning: identify the assumption blocking progress, test it with a concrete action, and produce a result someone else can replay.
 
-**[One board, two model runs](research-ledger/baba-neon-strict.md).** I gave Gemini 4 Neon High and Carbon High the same written rules, ADOS profile, and local tools. Independent replay found a WIN on Neon’s 459th move. Carbon returned a valid 244-move partial without a WIN. One run per model; this tests what happened in those runs, not whether the ADOS prompt improved either model.
+**[One board, two model runs](research-ledger/baba-neon-strict.md).** I tested Gemini 4 Neon High and Carbon High on the same written task. Carbon’s effective prompt is not verified. Independent replay found a WIN on Neon’s 459th move. Carbon returned a valid 244-move partial without a WIN. One run per model; this tests what happened in those runs, not whether the ADOS prompt improved either model.
 
 **Earlier exploratory runs:** see the [original Baba case study](research-ledger/baba-neon.md) for conditional routes and why they were not counted under the strict rules.
 
