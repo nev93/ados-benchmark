@@ -4,7 +4,7 @@ To move the rock in *Baba Is You*, the solver first had to move the words. Neon 
 
 That’s the kind of mistake I built ADOS to catch: a plan can be sound under the rule the solver imagined and fail under the one it has to play by. ADOS asks the model to test the rule its plan depends on before searching the whole board.
 
-[Inspect the replay checkpoints and controls](research-ledger/baba-neon-strict.md). These are runs on a frozen benchmark, not evidence that ADOS made Neon win. Stock Neon also solved the board; the separate Carbon timeout does not isolate a prompt effect. The ledger reports replay checks; it does not publish the board or the move strings.
+[Inspect the replay checkpoints and controls](research-ledger/baba-neon-strict.md#replay-checkpoints). These are runs on a frozen benchmark, not evidence that ADOS made Neon win. Stock Neon also solved the board; the separate Carbon timeout does not isolate a prompt effect. The ledger reports replay checks; it does not publish the board or the move strings.
 
 ## Verify the matched run
 
