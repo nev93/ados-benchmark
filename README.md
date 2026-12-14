@@ -1,6 +1,8 @@
 # ados-benchmark
 
-I built an offline verifier for a prompt experiment. It checks the task files against the archived manifest and regrades all 24 saved answers. [Run it on a clean checkout](#regrade-the-24-saved-answers): in a disposable copy, change one byte in a task file and the replay refuses it before scoring.
+Gemini 4 Neon High with ADOS solved a frozen *Baba Is You* board in 459 moves. In the independent replay, the same moves stopped winning when a newly formed movement rule took effect immediately instead of on the next turn. [See which rules and moves the win depended on](#puzzle-replay).
+
+I also built an offline grader for prompt comparisons. [Try it with two of your own prompts](#compare-your-own-prompts) or [regrade the 24 saved answers](#regrade-the-24-saved-answers).
 
 ## Compare your own prompts
 
@@ -37,9 +39,9 @@ This fixture checks that the report separates tasks solved by only one prompt fr
 
 ## Puzzle replay
 
-A 459-move route won on the frozen *Baba Is You* benchmark. When I replayed it with newly formed `MOVE` taking effect a tick earlier, it no longer won. That identifies a rule the win depended on; it doesn’t tell us whether the prompt helped.
+In Antigravity, Neon High with ADOS submitted the 459-move route without a follow-up. At move 427 the rock became pushable; at 447 it moved; at 450 the flag became the goal. The checker recorded the first win on move 459. [See the checkpoints and the timing test](research-ledger/baba-neon-strict.md#replay-checkpoints). Stock Neon High also won, on move 556; stock Carbon High submitted no route by its 60-minute cutoff. The board and move strings are withheld.
 
-[Inspect the replay checkpoints and controls](research-ledger/baba-neon-strict.md#replay-checkpoints). Stock Neon also solved the board. The ledger reports the checks but does not publish the board or move strings.
+In a [separate AI Studio run](research-ledger/baba-neon.md#the-saved-ai-studio-run-build-a-solver-then-improve-the-route), Neon High with ADOS built a solver before a follow-up, then found a way to restart a conveyor with the player still outside the room. Its 232-move route won when a word could overlap blocked ice. When the rules required the word to push the ice, the route blocked at move 114.
 
 <a id="verify-the-matched-run"></a>
 
