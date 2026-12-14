@@ -2,7 +2,7 @@
 
 **Which tasks become solvable when the prompt changes, and at what cost?** This is an evidence ledger, not a human-vs-model leaderboard. Research sources establish why a task is of interest and how to check it; they do not establish that its authors tried the same model task, or that a model surpassed them.
 
-I log passes, failures, and runs with no submission separately. The Baba case study tracks one replayed win and a stock-agent run that reached its cutoff without submitting a route. The ladder is where I compare prompts on the same model.
+I log passes, failures, and runs with no submission separately. The strict Baba case study tracks two replayed Neon wins and a stock Carbon run that reached its cutoff without submitting a route. The ladder is where I compare prompts on the same model.
 
 [First 2026 paired reconstruction results](2026-paired-pilot.md): Sol 3/4 plain, 3/4 with ADOS.
 
@@ -11,6 +11,7 @@ I log passes, failures, and runs with no submission separately. The Baba case st
 | Task | Model and setting | Elapsed | Outcome | What the evidence supports |
 |---|---|---:|---|---|
 | Baba Is You, frozen strict rules | Gemini 4 Neon High + ADOS, Antigravity, local code | 29 min reported by UI | **First WIN at input 459**; input 458 does not win | [Independently replayed one-shot benchmark pass](baba-neon-strict.md). Not a matched prompt comparison. |
+| Baba Is You, frozen strict rules | Gemini 4 Neon High, stock, no ADOS | 22m 36s to answer file | **First WIN at input 556**; input 555 does not win | [Independently replayed stock Neon win](baba-neon-strict.md#stock-neon-high-first-win-on-input-556). |
 | Baba Is You, frozen strict rules | Gemini 4 Carbon High, stock Main Agent, Antigravity, local code | 60 min cutoff; background task cancelled at 61 min 21 s | No final move sequence by cutoff; nothing to score | [Stock control, same frozen task](baba-neon-strict.md#stock-carbon-high-no-submission-by-cutoff). Cross-model and cross-profile comparison with the Neon win. |
 | Baba Is You, frozen strict rules | Gemini 4 Carbon High, earlier custom-profile selection, Antigravity, local code | 56 min reported by fully loaded UI | 244 valid moves; no WIN | [Earlier run, excluded from stock control](baba-neon-strict.md#earlier-carbon-partial-excluded-from-the-stock-condition). |
 | Baba Is You, frozen strict rules | Neon High + ADOS, Antigravity, shell unavailable | UI reported 6 s worked | Claimed 406-move WIN; independent replay rejected it | Tool-disabled run; not comparable with the working-shell setup. |
