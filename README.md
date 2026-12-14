@@ -1,12 +1,51 @@
 # ados-benchmark
 
+Two prompts can get the same score while solving different tasks. This repository lets you compare the saved responses from two prompts on the same graded ladder and see which tasks changed sides.
+
+## Compare your own prompts
+
+Which tasks did one prompt solve that the other missed? Try this offline from the
+checkout root with Python 3.11+. No installation, model call or private ADOS prompt is needed.
+
+```sh
+python3 -m ados_benchmark.compare_prompts --demo --labels direct check
+```
+
+These **synthetic** responses give both labels 3/5. Only `direct` solves task 1,
+only `check` solves task 2, both miss task 3 and both solve tasks 5 and 6.
+The grader skips code tasks so it never executes your responses.
+
+For a real comparison, choose two names and a tier (1–5) before collecting responses:
+
+```sh
+python3 -m ados_benchmark.compare_prompts --template --tier 1 --labels direct check > pairs.json
+# Fill in pairs.json before running the next command.
+python3 -m ados_benchmark.compare_prompts --input pairs.json --tier 1 --labels direct check
+```
+
+For each listed task, send the same [task Markdown](ab-ladder/tasks/) (for example
+[tier1/task1](ab-ladder/tasks/tier1/task1.md)) to the same model in two fresh sessions.
+Change only the system prompt. Keep settings, tools and budget fixed. Ask both to
+finish with `ANSWER: <answer>`. Replace each JSON `null` with the full saved response
+as a JSON string; preserve task order and hashes. Keep private responses out of Git.
+
+The checker verifies local task hashes and regrades the last answer line. Missing
+responses stop the comparison; a response with no answer line scores wrong. It cannot
+verify what you actually sent. Keys are public. If both solve everything, use a fresh,
+harder block rather than concluding the prompts are equivalent. This is a descriptive
+comparison, not a replication of the private ADOS intervention.
+
+## A case where the rules mattered
+
 To move the rock in *Baba Is You*, the solver first had to move the words. Neon High with ADOS formed `ROCK IS PUSH` on move 427, pushed the rock on 447, and won on 459. Drop the last move and there’s no win. Make `MOVE` take effect on the tick it is formed and the same route fails.
 
 That’s the kind of mistake I built ADOS to catch: a plan can be sound under the rule the solver imagined and fail under the one it has to play by. ADOS asks the model to test the rule its plan depends on before searching the whole board.
 
 [Inspect the replay checkpoints and controls](research-ledger/baba-neon-strict.md#replay-checkpoints). These are runs on a frozen benchmark, not evidence that ADOS made Neon win. Stock Neon also solved the board; the separate Carbon timeout does not isolate a prompt effect. The ledger reports replay checks; it does not publish the board or the move strings.
 
-## Verify the matched run
+<a id="verify-the-matched-run"></a>
+
+## Regrade the 24 saved answers
 
 From a clean checkout, run this from the repository root with Python 3.11+:
 
