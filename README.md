@@ -1,8 +1,8 @@
 # ados-benchmark
 
-I tested what a model’s puzzle solution depended on. Gemini 4 Neon High with ADOS solved a frozen *Baba Is You* board in 459 moves. The independent checker replayed the same inputs with newly formed `MOVE` rules taking effect immediately instead of on the next turn. The route no longer won. [Read the checkpoints and stock runs](#puzzle-replay).
+I tested what a model’s puzzle solution depended on. Gemini 4 Neon High with ADOS solved a frozen *Baba Is You* board in 459 moves. The independent checker replayed the same inputs with newly formed `MOVE` rules taking effect immediately instead of on the next turn. The route no longer won. [Read the checkpoints and stock runs](#puzzle-replay). The board and move strings are withheld.
 
-I also built an offline grader for prompt comparisons. [Try it with two of your own prompts](#compare-your-own-prompts) or [regrade the 24 saved answers](#regrade-the-24-saved-answers).
+I also built an offline grader so a team can test where a prompt changes which tasks the same model solves. [Try it with two of your own prompts](#compare-your-own-prompts) or [regrade the 24 saved answers](#regrade-the-24-saved-answers).
 
 ## Compare your own prompts
 
