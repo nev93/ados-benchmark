@@ -2,7 +2,7 @@
 
 I test whether changing a prompt changes which problems a model can solve. ADOS asks the model to test the rule its plan depends on before spending time searching for a solution.
 
-On a [Baba Is You benchmark](research-ledger/baba-neon-strict.md), Gemini 4 Neon High with ADOS produced a move sequence that an independent checker replayed to its first win on move 459. On the same board, task and written rules, stock Carbon High submitted no final move sequence by the 60-minute cutoff. The model and agent profile both changed between runs, so this comparison does not isolate ADOS’s effect.
+On a [frozen Baba Is You benchmark](research-ledger/baba-neon-strict.md), both Neon High setups won on independent replay: **459 moves with ADOS and 556 without it**. Stock Neon submitted sooner in these runs. One run per setup cannot establish a prompt effect; a stock Carbon timeout is a different-model comparison.
 
 **[Matched prompt experiment](blinded-ab/results/gemini-neon-high/).** ADOS and a length-matched control both scored 12/12 on Neon. That block could not distinguish them. The Baba solve shows what a single run achieved; it does not substitute for the A/B comparison.
 
@@ -17,7 +17,7 @@ Michał Łacina — [GitHub](https://github.com/nev93) · [LinkedIn](https://www
 [Research-challenge ledger](research-ledger/): run times, evidence grades, and public research sources. Exploratory runs are kept separate from the matched ladder.
 
 - A matched-condition pilot of the **Phase 0 suite** on Kaggle Community Benchmarks (no system prompt, structured chain-of-thought, a short “discovery” baseline, a length-matched control, and ADOS) scored **100% in every condition**. The suite could not separate the prompts. The per-item table and model names from that pilot are not in this checkout ([results/README.md](results/README.md)), so treat it as a documented observation, not a published result.
-- A **harder 30-task ladder** (`ab-ladder/`) was built to break that ceiling. A blinded A/B evaluation of ADOS vs a length-matched control, on the **12 tasks in tiers 1–2 with one seed** (24 outputs; not the full 30-task ladder), was run against **gemini-4-neon** (thinking High, max output 1048576, Search grounding off; one independent call per item). Token counts and latency were not logged. ADOS scored **100% (12/12; task-bootstrap 95% CI 100.0–100.0%)**; the control scored **100% (12/12; 100.0–100.0%)**. The primary paired difference (ADOS − control) was **0.0 percentage points** (CI +0.0 to +0.0; two-sided sign-flip p = 1.000; 12 ties). This is a **ceiling result** on these 12 tasks: both conditions solved every item, so they did not differ and the ladder's easier tiers did not separate the prompts on this model. Tiers 3–5 are in progress: responses are being collected; nothing has been graded or unblinded. Protocol, frozen scores, and the table are in [`blinded-ab/results/gemini-neon-high/`](blinded-ab/results/gemini-neon-high/).
+- A **harder 30-task ladder** (`ab-ladder/`) was built to break that ceiling. A blinded A/B evaluation of ADOS vs a length-matched control, on the **12 tasks in tiers 1–2 with one seed** (24 outputs; not the full 30-task ladder), was run against **gemini-4-neon** (thinking High, max output 1048576, Search grounding off; one independent call per item). Token counts and latency were not logged. ADOS scored **100% (12/12; task-bootstrap 95% CI 100.0–100.0%)**; the control scored **100% (12/12; 100.0–100.0%)**. The primary paired difference (ADOS − control) was **0.0 percentage points** (CI +0.0 to +0.0; two-sided sign-flip p = 1.000; 12 ties). This is a **ceiling result** on these 12 tasks: both conditions solved every item, so they did not differ and the ladder's easier tiers did not separate the prompts on this model. The repository contains no graded tier 3–5 results. Protocol, frozen scores, and the table are in [`blinded-ab/results/gemini-neon-high/`](blinded-ab/results/gemini-neon-high/).
 
 No other confirmatory ladder scores are claimed here.
 
@@ -34,16 +34,16 @@ No other confirmatory ladder scores are claimed here.
 - **Seeded task suite with deterministic verifiers.** 30 Phase 0 tasks across 5 families (`suite.json`, seed `20261130`); generation determinism is tested.
 - **Five-tier, 30-task ladder** (`ab-ladder/`). Every answer key is checked by two independent computations. Bug-fix tasks are graded by running 500 hidden tests.
 - **Blinded A/B protocol and runner** (`blinded-ab/`). Per-call opaque IDs, a sealed condition schedule, scores hashed before unblinding, an OpenTimestamps stamp, and a blinding-leakage audit.
-- **Tiers 1–2 confirmatory run** on gemini-4-neon. Ceiling result, 12/12 vs 12/12; see [Results](#results).
+- **Tiers 1–2 archived result** on gemini-4-neon: 12/12 vs 12/12. Run `python blinded-ab/replay_public_scores.py` from the repository root to regrade the 24 saved answer records and verify the frozen score hash without model access.
 - **Efficiency tooling**: `ados-benchmark efficiency` reports tokens, latency, cost per correct answer and accuracy per 1k tokens, each with task-bootstrap 95% CIs.
 
-### In progress
+### Protocol only: tiers 3–5
 
-- **Tiers 3–5, pre-registered 3 Dec 2026.** The config, task manifest and sealed schedule were hashed before any scored call (the schedule covers the full ladder, one seed; the 36 tier 3–5 calls are queued). The hashes are in `blinded-ab/results/gemini-neon-high-t345/audit.log`, and the config is alongside it. No tier 3–5 scores exist yet.
+- **Tiers 3–5, pre-registered 3 Dec 2026.** The config, task manifest and sealed schedule were hashed before any scored call (the schedule covers the full ladder, one seed; the 36 tier 3–5 calls are queued). The hashes are in `blinded-ab/results/gemini-neon-high-t345/audit.log`, and the config is alongside it. The committed files establish the prepared block, not completed calls or results.
 
-## Next
+## Pending milestones
 
-Each item is ticked only in the commit that adds its artefact. Dates are targets; a missed date stays unticked with a note, not silently re-dated. Later work is in [ROADMAP.md](ROADMAP.md).
+The dates below are original targets, not claims that a run is currently underway. Each item is ticked only in the commit that adds its artefact. Dates are targets; a missed date stays unticked with a note, not silently re-dated. Later work is in [ROADMAP.md](ROADMAP.md).
 
 | Target | Milestone | Deliverable and acceptance test |
 |---|---|---|

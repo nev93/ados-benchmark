@@ -26,7 +26,11 @@ The stock Carbon run used the same frozen board, task prompt and written rules. 
 
 The final transcript contained no final move sequence and the project had no answer file. I recorded a timeout without a submission, so there was no route to replay.
 
-Neon with ADOS and stock Carbon are two settings on the same task, with different models and agent profiles. There is no stock Neon result as of this report. Isolating the effect of the prompt would require keeping the model, tool access and budget fixed.
+## Stock Neon High: first WIN on input 556
+
+The later stock Neon High run used the frozen board and movement rules without ADOS. Its submitted route reached first WIN on input **556** in the independent checker; removing the final input did not win. The answer file was written **22m 36s** after launch; the UI displayed **23m**. On input 547 the rock pushed the `WIN` word under `FLAG IS`; the route did not rely on `ROCK IS WEAK`.
+
+Both Neon runs solved the task. Stock submitted sooner in these observations; the ADOS run returned a shorter route. Neither run was asked to optimize route length. The 22m 36s is elapsed to the stock answer file; 23m and 29m are rounded UI work labels, not a controlled latency comparison. One run per setup does not establish a prompt effect. The different-model stock Carbon timeout does not establish one either.
 
 ## Earlier Carbon partial, excluded from the stock condition
 
