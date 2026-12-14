@@ -1,6 +1,6 @@
 # ados-benchmark
 
-Gemini 4 Neon High with ADOS solved a frozen *Baba Is You* board in 459 moves. In the independent replay, the same moves stopped winning when a newly formed movement rule took effect immediately instead of on the next turn. [See which rules and moves the win depended on](#puzzle-replay).
+I tested what a model’s puzzle solution depended on. Gemini 4 Neon High with ADOS solved a frozen *Baba Is You* board in 459 moves. The independent checker replayed the same inputs with newly formed `MOVE` rules taking effect immediately instead of on the next turn. The route no longer won. [Read the checkpoints and stock runs](#puzzle-replay).
 
 I also built an offline grader for prompt comparisons. [Try it with two of your own prompts](#compare-your-own-prompts) or [regrade the 24 saved answers](#regrade-the-24-saved-answers).
 
@@ -59,7 +59,7 @@ The tasks did not distinguish the prompts. This check verifies the archived scor
 
 ## Results
 
-The matched experiment used Gemini 4 Neon High with search grounding off, one fresh chat per call, and a length-matched control. Tiers 1–2 cover 12 tasks and 24 outputs in one schedule block. Both arms solved all 12 tasks, so this block does not estimate an advantage from ADOS. The web UI did not expose a sampling seed, and no token counts or latency were logged. [Paired results and frozen scores](blinded-ab/results/gemini-neon-high/).
+The matched experiment used Gemini 4 Neon High with search grounding off, one fresh chat per call, and a length-matched control. Tiers 1–2 cover 12 tasks and 24 outputs in one schedule block. Both arms solved all 12 tasks. A follow-up should use fresh tasks with enough room to distinguish the prompts. The web UI did not expose a sampling seed, and no token counts or latency were logged. [Paired results and frozen scores](blinded-ab/results/gemini-neon-high/).
 
 The earlier [Phase 0 pilot](results/README.md) also hit a ceiling. Its model names and per-item table are not included here. For exploratory puzzle runs, see the [research ledger](research-ledger/) and [earlier Baba case](research-ledger/baba-neon.md).
 
