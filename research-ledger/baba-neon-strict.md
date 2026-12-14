@@ -2,6 +2,8 @@
 
 **Gemini 4 Neon High with ADOS reached its first WIN on input 459 in a fresh tool-enabled run with no follow-up prompt.** The Antigravity UI reported 29 minutes of work. This result is for the benchmark defined by its frozen starting board and movement rules, not a claim about replay in the commercial game.
 
+## Replay checkpoints
+
 | Check | Independent replay |
 | --- | --- |
 | First `KEKE IS MOVE` | Input 94 |
@@ -10,6 +12,7 @@
 | First `FLAG IS WIN` | Input 450 |
 | First `WIN` | Input 459, Baba and the flag both at (15,8) |
 | Drop the last input | No WIN |
+| Apply newly formed `MOVE` immediately instead of next tick | No WIN for the 459-input route |
 | Known positive control | First WIN at input 340 |
 
 The model received the strict rules before the run, could write and run local code, and was instructed not to use the web, previous runs, or other models. The repaired local agent profile was checked with a real shell command before the solve. An earlier session without shell access returned 406 moves that failed replay and is not a matched model comparison. The strict replay uses rule snapshots at the start of each tick for movement and a same-tick MOVE reversal when blocked; the 459-input route did not pass the delayed-reversal or immediate MOVE-activation alternatives tested.
