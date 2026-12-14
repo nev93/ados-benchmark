@@ -4,6 +4,8 @@ I tested what a model’s puzzle solution depended on. Gemini 4 Neon High with A
 
 I also built an offline grader so a team can test where a prompt changes which tasks the same model solves. [Try it with two of your own prompts](#compare-your-own-prompts) or [regrade the 24 saved answers](#regrade-the-24-saved-answers).
 
+[For paired score comparisons from completed evaluation runs, see my HELM audit](https://github.com/nev93/leaderboard-significance/blob/main/MODEL-EVAL.md).
+
 ## Compare your own prompts
 
 Use Python 3.11+ from the checkout root. Choose two prompt labels and a tier before collecting responses. The grader skips code tasks and does not execute response text.
