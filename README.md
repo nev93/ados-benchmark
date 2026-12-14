@@ -2,9 +2,21 @@
 
 I test whether changing a prompt changes which problems a model can solve. ADOS asks the model to test the rule its plan depends on before spending time searching for a solution.
 
-On a [frozen Baba Is You benchmark](research-ledger/baba-neon-strict.md), both Neon High setups won on independent replay: **459 moves with ADOS and 556 without it**. Stock Neon submitted sooner in these runs. One run per setup cannot establish a prompt effect; a stock Carbon timeout is a different-model comparison.
+## Verify the matched run
 
-**[Matched prompt experiment](blinded-ab/results/gemini-neon-high/).** ADOS and a length-matched control both scored 12/12 on Neon. That block could not distinguish them. The Baba solve shows what a single run achieved; it does not substitute for the A/B comparison.
+From a clean checkout, run this from the repository root with Python 3.11+:
+
+```sh
+python blinded-ab/replay_public_scores.py
+```
+
+**Expected:** ADOS 12/12, length-matched control 12/12. The script regrades 24 saved answers and verifies the frozen score hash. No API key, model access, or package installation is required.
+
+The tasks did not distinguish the prompts. This check verifies the archived scores, not a fresh run: the ADOS prompt and full responses are withheld. [Protocol](blinded-ab/PROTOCOL.md) · [Answer records, hashes, and results](blinded-ab/results/gemini-neon-high/).
+
+## Separate puzzle replay
+
+On a [frozen Baba Is You benchmark](research-ledger/baba-neon-strict.md), both Neon High setups won on independent replay: **459 moves with ADOS and 556 without it**. Stock Neon submitted sooner in these runs. One run per setup cannot establish a prompt effect; a stock Carbon timeout is a different-model comparison.
 
 **Earlier exploratory runs:** see the [original Baba case study](research-ledger/baba-neon.md) for conditional routes and why they were not counted under the strict rules.
 
@@ -34,7 +46,7 @@ No other confirmatory ladder scores are claimed here.
 - **Seeded task suite with deterministic verifiers.** 30 Phase 0 tasks across 5 families (`suite.json`, seed `20261130`); generation determinism is tested.
 - **Five-tier, 30-task ladder** (`ab-ladder/`). Every answer key is checked by two independent computations. Bug-fix tasks are graded by running 500 hidden tests.
 - **Blinded A/B protocol and runner** (`blinded-ab/`). Per-call opaque IDs, a sealed condition schedule, scores hashed before unblinding, an OpenTimestamps stamp, and a blinding-leakage audit.
-- **Tiers 1–2 archived result** on gemini-4-neon: 12/12 vs 12/12. Run `python blinded-ab/replay_public_scores.py` from the repository root to regrade the 24 saved answer records and verify the frozen score hash without model access.
+- **Tiers 1–2 archived result** on gemini-4-neon: [regrade the saved answers](#verify-the-matched-run).
 - **Efficiency tooling**: `ados-benchmark efficiency` reports tokens, latency, cost per correct answer and accuracy per 1k tokens, each with task-bootstrap 95% CIs.
 
 ### Protocol only: tiers 3–5
